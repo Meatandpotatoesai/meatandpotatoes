@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://meatandpotatoes.ai/cookbook</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -267,6 +267,18 @@
   <url>
     <loc>https://meatandpotatoes.ai/agi-what-it-actually-means</loc>
     <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://meatandpotatoes.ai/voters-didnt-reject-ai</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://meatandpotatoes.ai/voters-didnt-reject-ai-interactive</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Midterms and AI, Interactive — Meat &amp; Potatoes</title>
+<meta name="description" content="The midterms and AI as a board you can open one level at a time: Washington, the states, your town, and what none of them moved. Who can now say no to AI, and what it means for you.">
+<meta property="og:title" content="The Midterms and AI, Interactive — Meat &amp; Potatoes">
+<meta property="og:description" content="The midterms and AI as a board you can open one level at a time: Washington, the states, your town, and what none of them moved. Who can now say no to AI, and what it means for you.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://meatandpotatoes.ai/voters-didnt-reject-ai-interactive">
+<meta property="og:image" content="https://meatandpotatoes.ai/assets/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Meat &amp; Potatoes">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://meatandpotatoes.ai/voters-didnt-reject-ai-interactive">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The Midterms and AI, Interactive",
+  "description": "The midterms and AI as a board you can open one level at a time: Washington, the states, your town, and what none of them moved. Who can now say no to AI, and what it means for you.",
+  "image": "https://meatandpotatoes.ai/assets/og-default.jpg",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "author": {
+    "@type": "Organization",
+    "name": "Meat & Potatoes",
+    "url": "https://meatandpotatoes.ai/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://meatandpotatoes.ai/#organization",
+    "name": "Meat & Potatoes",
+    "url": "https://meatandpotatoes.ai/",
+    "description": "A free blog by an AI consulting practice.",
+    "logo": "https://meatandpotatoes.ai/assets/og-default.jpg"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://meatandpotatoes.ai/voters-didnt-reject-ai-interactive"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./mp.css">
+<script src="./mp.js" defer></script>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-padding-top: 96px; }
+  body { margin:0; }
+  a { text-decoration: none; }
+  a:focus-visible { outline:2px solid #b0463a; outline-offset:3px; }
+  a.navlink:hover { background:#1c1813; color:#ece4d4 !important; }
+  a.crumb:hover { color:#b0463a !important; }
+  a.footlink:hover { color:#ece4d4 !important; }
+  a.workbtn:hover { background:#9a3b30 !important; }
+
+:where(.mpx), :where(.mpx) *, :where(.mpx) *::before, :where(.mpx) *::after { box-sizing:border-box; margin:0; padding:0; }
+:root{
+  /* Meat & Potatoes house style (locked, single theme). Layout: 860px newspaper column; a hairline-ruled board of tiles; one card opens full width under its row. */
+  --paper:#ece4d4;--paper-2:#e2d8c4;--ink:#1c1813;--accent:#8B7355;--divider:#cfc5b0;--muted:#4A4840;--muted-2:#5A5852;
+  --mustard:#B8902A;--mustard-tx:#FDF5DC;--blue:#2A4E8C;--blue-tx:#E0EAFA;--green:#3E6B47;--green-tx:#E8F2EA;--red:#b0463a;--red-tx:#FAF0E0;
+  --display:'Fraunces',Georgia,serif;--body:'Hanken Grotesk',Arial,sans-serif;
+  color-scheme:light;
+}
+[hidden]{display:none!important}
+html{font-size:16px;-webkit-text-size-adjust:100%}
+.mpx {font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+.announce{background:var(--ink);color:var(--paper);font-size:11px;font-weight:bold;letter-spacing:.1em;text-transform:uppercase;text-align:center;padding:9px 16px}
+.nav{max-width:860px;margin:0 auto;padding:22px 24px 16px;display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1.5px solid var(--ink)}
+.logo{font-family:var(--display);font-size:22px;letter-spacing:.01em;color:var(--ink);text-decoration:none}
+.logo-sub{font-size:10px;font-weight:bold;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);display:block;margin-top:2px;font-family:var(--body)}
+.nav-links{display:flex;gap:22px}
+.nav-links a{font-size:11px;font-weight:bold;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px 72px}
+.col{max-width:680px;margin:0 auto}
+.masthead{padding:48px 0 28px;border-bottom:1px solid var(--divider);margin-bottom:32px}
+.tag{display:inline-block;font-size:10px;font-weight:bold;letter-spacing:.13em;text-transform:uppercase;padding:4px 9px;margin-bottom:20px;background:var(--mustard);color:var(--mustard-tx)}
+.eyebrow,.minilabel,.group-label,.mp-label{font-size:10px;font-weight:bold;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.eyebrow{margin-bottom:14px}
+.minilabel{margin-bottom:8px}
+h1.title{font-family:var(--display);font-size:38px;font-weight:normal;line-height:1.12;letter-spacing:-.01em;margin-bottom:18px;text-wrap:balance}
+.standfirst{font-size:17px;color:var(--muted);line-height:1.6}
+.byline{font-size:11px;letter-spacing:.04em;color:var(--accent);margin-top:22px;text-transform:uppercase;font-weight:bold}
+.col p,.card p{font-size:16px;line-height:1.75;margin-bottom:18px}
+.col p.lede{font-size:18px;line-height:1.7}
+h2.section{font-family:var(--display);font-size:26px;font-weight:normal;letter-spacing:-.01em;line-height:1.2;margin:48px 0 14px;padding-top:28px;border-top:1px solid var(--divider);text-wrap:balance}
+h2.section.no-rule{border-top:none;padding-top:0;margin-top:0}
+.boxnote{border:1px solid var(--divider);padding:20px 22px;margin:28px 0}
+.boxnote p{font-size:15px;margin-bottom:10px;color:var(--muted)}
+.boxnote p:last-child{margin-bottom:0}
+.pullquote{margin:32px 0;padding:4px 0 4px 22px;border-left:3px solid var(--accent)}
+.pullquote p{font-family:var(--display);font-size:21px;font-style:italic;line-height:1.4;margin-bottom:0}
+.inline-link{color:var(--red);text-decoration:none;border-bottom:1px solid var(--divider)}
+.inline-link:hover{border-bottom-color:var(--red)}
+.callout{border-left:2px solid var(--accent);padding:4px 0 4px 20px;margin:22px 0 26px}
+.callout p{font-size:15px;margin-bottom:0;color:var(--muted)}
+ol.steps{margin:22px 0;list-style:none;counter-reset:step}
+ol.steps li{position:relative;padding-left:42px;margin-bottom:14px;font-size:16px;line-height:1.6;counter-increment:step}
+ol.steps li::before{content:counter(step);position:absolute;left:0;top:0;font-family:var(--display);font-size:20px;color:var(--red);font-weight:bold;line-height:1.3}
+.scale{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px}
+.scale th{text-align:left;font-size:10px;font-weight:bold;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);padding:10px 12px;border-bottom:1.5px solid var(--ink);vertical-align:bottom}
+.scale td{padding:11px 12px;border-bottom:1px solid var(--divider);color:var(--muted);vertical-align:top;line-height:1.5}
+.scale td.rowlabel{font-weight:bold;color:var(--ink);font-size:13px}
+.tablewrap{overflow-x:auto}
+.verdict,.chip{display:inline-block;font-family:var(--body);font-size:9px;font-weight:bold;letter-spacing:.12em;text-transform:uppercase;padding:3px 7px;white-space:nowrap;vertical-align:middle}
+.v-fail,.c-red{background:var(--red);color:var(--red-tx)}
+.v-pass,.c-green{background:var(--green);color:var(--green-tx)}
+.v-half,.v-early,.c-mustard{background:var(--mustard);color:var(--mustard-tx)}
+.v-changed,.c-blue{background:var(--blue);color:var(--blue-tx)}
+.v-unchanged,.c-outline{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.qa{margin:18px 0}
+.qa .q{font-family:var(--display);font-size:18px;margin-bottom:14px}
+.qa .ans{padding-left:20px;border-left:2px solid var(--ink)}
+.qa .ans-label{font-size:10px;font-weight:bold;letter-spacing:.16em;text-transform:uppercase;margin-bottom:5px;color:var(--accent)}
+.qa .ans-text{font-size:15px;line-height:1.6}
+
+/* ── The board ── */
+.board-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-top:8px}
+.board-head p{font-size:15px;color:var(--muted);max-width:520px;margin:0}
+.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.progress{font-size:11px;letter-spacing:.06em;color:var(--accent);font-weight:bold;text-transform:uppercase;font-variant-numeric:tabular-nums}
+.btn{font-family:var(--body);font-size:11px;font-weight:bold;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);background:transparent;border:1px solid var(--ink);padding:8px 12px;cursor:pointer;line-height:1.3;text-align:left}
+.btn:hover:not(:disabled),.btn[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.btn:disabled{border-color:var(--divider);color:var(--accent);cursor:default}
+.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:18px}
+.filters .minilabel{margin:0 4px 0 0}
+.group{margin-top:30px}
+.group-label{display:flex;gap:12px;align-items:baseline;padding-bottom:8px;border-bottom:1.5px solid var(--ink)}
+.group-label span{font-weight:normal;letter-spacing:.03em;text-transform:none;font-size:12px;color:var(--muted-2)}
+.grid{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-auto-flow:row dense;border-left:1px solid var(--divider)}
+.cols-3{--cols:3}.cols-4{--cols:4}.cols-5{--cols:5}
+.tile{font-family:var(--body);color:var(--ink);background:var(--paper);border:0;border-right:1px solid var(--divider);border-bottom:1px solid var(--divider);padding:16px 16px 14px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:6px;min-height:156px;line-height:1.45}
+.tile:hover{background:var(--paper-2)}
+.tile:focus-visible,.btn:focus-visible,.card:focus-visible,.linkbtn:focus-visible,.card-close:focus-visible{outline:2px solid var(--red);outline-offset:-2px}
+.tile-num{font-family:var(--display);font-size:20px;color:var(--red);line-height:1}
+.tile-title{font-family:var(--display);font-size:17px;line-height:1.25}
+.cols-5 .tile-title{font-size:16px}
+.tile-teaser{font-size:13px;color:var(--muted);line-height:1.5}
+.tile-foot{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between}
+.tile-chips{display:flex;flex-wrap:wrap;gap:4px}
+.tile-open{font-size:10px;font-weight:bold;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-left:auto}
+.tile-open::after{content:"Open +"}
+.tile.is-read .tile-open::after{content:"Read \00B7  open +"}
+.tile[aria-expanded="true"]{background:var(--ink);color:var(--paper)}
+.tile[aria-expanded="true"] .tile-teaser,.tile[aria-expanded="true"] .tile-open{color:var(--divider)}
+.tile[aria-expanded="true"] .tile-num{color:var(--paper)}
+.tile[aria-expanded="true"] .tile-open::after{content:"Close \00D7"}
+.tile[aria-expanded="true"] .c-outline{color:var(--divider);box-shadow:inset 0 0 0 1px var(--divider)}
+.tile.is-dim{opacity:.32}
+.card{grid-column:1/-1;position:relative;background:var(--paper);border-top:3px solid var(--ink);border-right:1px solid var(--divider);border-bottom:1px solid var(--divider);padding:26px 28px 22px;scroll-margin-top:10px;min-width:0}
+.card:focus{outline:none}
+.card-title{font-family:var(--display);font-size:24px;font-weight:normal;line-height:1.25;letter-spacing:-.01em;margin:0 90px 16px 0;text-wrap:balance}
+.card-title .num{color:var(--red);margin-right:10px}
+.card > p,.card > ol,.card > .boxnote,.card > .pullquote,.card > .callout,.card > .qa,.card > .by2028,.card > .related{max-width:680px}
+.card-close{position:absolute;top:22px;right:24px;font-family:var(--body);font-size:10px;font-weight:bold;letter-spacing:.14em;text-transform:uppercase;background:transparent;color:var(--ink);border:1px solid var(--ink);padding:6px 9px;cursor:pointer}
+.card-close:hover{background:var(--ink);color:var(--paper)}
+.card-nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:24px;padding-top:16px;border-top:1px solid var(--divider)}
+.card .figure,.card .fig,.col .fig{margin:24px 0;width:auto;max-width:none;overflow-x:auto;border-top:1px solid var(--divider);border-bottom:1px solid var(--divider);padding:14px 0 10px}
+.card .figure svg,.card .fig svg,.col .fig svg{display:block;width:100%;min-width:620px;height:auto}
+figcaption{font-size:12px;color:var(--accent);font-style:italic;margin-top:8px}
+.by2028{border:1px solid var(--divider);padding:12px 16px;margin:22px 0 4px;font-size:15px}
+.by2028 .minilabel{display:block;margin-bottom:2px}
+.related{margin-top:18px;font-size:13px;display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
+.related .minilabel{margin:0}
+.linkbtn{font:inherit;font-size:13px;color:var(--red);background:none;border:0;border-bottom:1px solid var(--divider);padding:0;cursor:pointer;text-align:left}
+.linkbtn:hover{border-bottom-color:var(--red)}
+.show-all .tile,.show-all .card-close,.show-all .card-nav,.show-all .filters{display:none}
+.show-all .grid{display:block;border-left:0}
+.show-all .card{border-right:0;border-top-width:1px;padding-left:0;padding-right:0}
+
+.sources{margin-top:48px;padding-top:24px;border-top:1px solid var(--divider)}
+.sources h2{font-family:var(--display);font-size:20px;font-weight:normal;margin-bottom:14px}
+.sources p,.sources li{font-size:12px;color:var(--muted-2);line-height:1.6;margin-bottom:10px}
+.sources ol{padding-left:18px}
+.sources .note{font-size:12px;color:var(--accent);margin-top:10px;font-style:italic}
+.footer{max-width:860px;margin:0 auto;padding:28px 24px 48px;border-top:1px solid var(--divider);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.footer p{font-size:11px;color:#8a7d68;letter-spacing:.03em;max-width:560px;line-height:1.5}
+.footer .badge{background:#E8C84A;color:#5A4010;font-size:10px;font-weight:bold;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;white-space:nowrap}
+@media (max-width:860px){.cols-5{--cols:3}.cols-4{--cols:2}}
+@media (max-width:640px){.cols-3,.cols-5{--cols:2}h1.title{font-size:30px}h2.section{font-size:22px}.nav-links{gap:14px}.card{padding:22px 18px 18px}.card-close{right:14px;top:18px}.card-title{font-size:21px}}
+@media (max-width:430px){.cols-3,.cols-4,.cols-5{--cols:1}.tile{min-height:0}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.col-wide{margin:24px 0;overflow-x:auto}
+.col-wide svg{display:block;width:100%;min-width:620px;height:auto}
+.tile-chips{min-width:0;max-width:100%}
+.tile .chip{white-space:normal;max-width:100%;line-height:1.35}
+
+.cols-1{--cols:1}
+.cols-1 .tile{min-height:0}
+.cols-1 .tile-title{font-size:20px}
+.tile-alias .tile-open::after{content:"Opens under Local voters \2193"}
+.ripple{display:flex;gap:32px;align-items:center;margin:24px 0 4px;padding:22px 0;border-top:1.5px solid var(--ink);border-bottom:1px solid var(--divider)}
+.ripple-fig{flex:0 0 42%;max-width:380px}
+.ripple-fig svg{display:block;width:100%;height:auto}
+.ripple-side{flex:1;min-width:0}
+.ripple-lede{font-size:15px;color:var(--muted);margin:0 0 6px}
+.ripple-list{list-style:none}
+.ring{fill:none;stroke:var(--ink);stroke-width:1;pointer-events:none}
+.ring[data-ring="4"]{stroke-dasharray:4 4}
+.ring.is-hot{stroke:var(--red);stroke-width:2.5}
+.hit{fill:transparent;cursor:pointer}
+.ring-num{font-family:var(--display);font-size:20px;fill:var(--red);pointer-events:none}
+.ring-cap{font-family:var(--body);font-size:8.5px;font-weight:bold;letter-spacing:.16em;fill:var(--accent);pointer-events:none}
+.ring-btn{display:grid;grid-template-columns:30px 1fr;gap:4px;width:100%;text-align:left;font-family:var(--body);color:var(--ink);background:none;border:0;border-top:1px solid var(--divider);padding:11px 8px 10px 4px;cursor:pointer;line-height:1.45}
+.ring-btn:hover,.ring-btn.is-hot{background:var(--paper-2)}
+.ring-btn:focus-visible{outline:2px solid var(--red);outline-offset:-2px}
+.ring-n{font-family:var(--display);font-size:20px;color:var(--red);line-height:1.2}
+.ring-title{display:block;font-family:var(--display);font-size:17px}
+.ring-text{display:block;font-size:13px;color:var(--muted)}
+.ring-go{display:block;margin-top:4px;font-size:10px;font-weight:bold;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.show-all .ripple{display:none}
+@media (max-width:700px){.ripple{flex-direction:column;align-items:stretch;gap:14px}.ripple-fig{flex:none;width:72%;max-width:300px;margin:0 auto}}
+.tile-alias[data-open="the-rules"] .tile-open::after{content:"Opens under Washington \2191"}
+
+.ring-row{display:block;border-top:1px solid var(--divider);padding:11px 8px 10px 4px;line-height:1.45}
+.ring-row.is-hot{background:var(--paper-2)}
+.ripple .hit{cursor:default}
+.ripple{margin-top:36px}
+.show-all .ripple{display:flex}
+.ripple{border-bottom:0;padding-bottom:6px}
+
+.tile-level{display:grid;grid-template-columns:240px minmax(0,1fr) auto;gap:10px 28px;align-items:start;padding:20px 18px}
+.level-name,.level-mid{display:block;min-width:0}
+.level-kicker{display:block;font-size:10px;font-weight:bold;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.tile-level .tile-title{display:block;font-size:21px;line-height:1.2}
+.tile-level .tile-teaser{display:block;font-size:14px}
+.level-inside{display:block;font-size:13px;color:var(--ink);margin-top:8px;line-height:1.5}
+.level-inside b{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-right:6px}
+.level-side{display:flex;flex-direction:column;align-items:flex-end;gap:12px;white-space:nowrap}
+.tile-level[aria-expanded="true"] .level-kicker,.tile-level[aria-expanded="true"] .level-inside b{color:var(--divider)}
+.tile-level[aria-expanded="true"] .level-inside{color:var(--paper)}
+.issue-h{font-family:var(--display);font-size:20px;font-weight:normal;line-height:1.3;max-width:680px;margin:34px 0 12px;padding-top:24px;border-top:1px solid var(--divider)}
+.card-title + .issue-h{margin-top:4px;padding-top:0;border-top:0}
+@media (max-width:760px){.tile-level{grid-template-columns:1fr}.level-side{flex-direction:row;align-items:center;justify-content:space-between}}
+
+  /* cross-link between the article and its interactive version */
+  .xlink { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin:22px 0 0; padding:14px 18px; border:1.5px solid #1c1813; border-radius:4px; background:#e2d8c4; color:#1c1813; font-size:15px; line-height:1.45; }
+  .xlink:hover { background:#1c1813; color:#ece4d4; }
+  .xlink b { font-family:'Fraunces', Georgia, serif; font-weight:600; }
+  .xlink span.go { font-size:11px; font-weight:bold; letter-spacing:0.12em; text-transform:uppercase; white-space:nowrap; }
+  .xlink-end { margin:40px 0 0; }
+  .mpx a.inline-link { color:#b0463a; border-bottom:1px solid #cfc5b0; }
+  .mpx a.inline-link:hover { border-bottom-color:#b0463a; }
+  .mpx .card { scroll-margin-top:96px; }
+  .mpx .mp-subscribe { margin-top:48px; }
+</style>
+<noscript><style>.card[hidden]{display:block!important}.tile,.controls,.filters,.ripple{display:none}.grid{display:block}</style></noscript></head>
+<body>
+
+<div style="background:#ece4d4; color:#1c1813; font-family:'Hanken Grotesk', system-ui, sans-serif; min-height:100vh; -webkit-font-smoothing:antialiased;">
+
+  <!-- NAV -->
+  <header style="position:sticky; top:0; z-index:60; background:#ece4d4; border-bottom:3px solid #1c1813;">
+    <nav style="max-width:1180px; margin:0 auto; padding:18px 32px; display:flex; align-items:center; justify-content:space-between; gap:24px;">
+      <a href="index.html" style="display:flex; flex-direction:column; line-height:0.96;">
+        <span style="font-family:'Fraunces', Georgia, serif; font-weight:700; font-size:19px; letter-spacing:-0.01em; color:#1c1813;">MEAT <span style="color:#b0463a;">&amp;</span> POTATOES</span>
+        <span style="font-weight:600; font-size:8.5px; letter-spacing:0.34em; text-transform:uppercase; color:#b0463a; margin-top:4px;">Plain-spoken AI</span>
+      </a>
+      <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+        <a class="navlink" href="what.html" style="font-family:'Fraunces', serif; font-weight:600; font-size:14px; padding:8px 15px; border:2px solid transparent; border-radius:5px; color:#1c1813;">What</a>
+        <a class="navlink" href="why.html" style="font-family:'Fraunces', serif; font-weight:600; font-size:14px; padding:8px 15px; border:2px solid transparent; border-radius:5px; color:#1c1813;">Why</a>
+        <a class="navlink" href="how.html" style="font-family:'Fraunces', serif; font-weight:600; font-size:14px; padding:8px 15px; border:2px solid transparent; border-radius:5px; color:#1c1813;">How</a>
+        <a class="navlink" href="where.html" style="font-family:'Fraunces', serif; font-weight:600; font-size:14px; padding:8px 15px; border:2px solid transparent; border-radius:5px; color:#1c1813;">Where</a>
+        <a class="navlink" href="who.html" style="font-family:'Fraunces', serif; font-weight:600; font-size:14px; padding:8px 15px; border:2px solid transparent; border-radius:5px; color:#1c1813;">Who</a>
+        <a href="cookbook.html" style="font-family:'Fraunces', serif; font-weight:600; font-size:14px; padding:8px 15px; border:2px solid #1c1813; border-radius:5px; color:#ece4d4; background:#b0463a;">Cookbook</a>
+        <a class="workbtn" href="index.html#consult" style="font-family:'Fraunces', serif; font-weight:600; font-size:14px; color:#ece4d4; background:#b0463a; padding:9px 17px; border:2.5px solid #1c1813; border-radius:5px; box-shadow:3px 3px 0 rgba(28,20,15,0.22); margin-left:6px;">Work with us</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- BREADCRUMB -->
+  <div style="max-width:1180px; margin:0 auto; padding:28px 32px 0;">
+    <a class="crumb" href="cookbook.html" style="font-family:'Hanken Grotesk', sans-serif; font-size:13px; letter-spacing:0.08em; color:#8a7d68;">← BACK TO THE COOKBOOK</a>
+  </div>
+
+  <div class="mpx">
+<main class="wrap">
+  <div class="col">
+    <header class="masthead">
+      <span class="tag">In Depth</span>
+      <div class="eyebrow">The midterms and AI · Interactive version</div>
+      <h1 class="title">Voters didn't reject AI. They rejected the bill.</h1>
+      <p class="standfirst">Did the midterms change the course of AI? Yes, but not the way the headlines say. Democrats took Congress, three big data-center states changed hands, and AI stocks had their worst day in years. Here's what actually changed, what didn't, and what any of it means for you — no hype, in either direction.</p>
+      <div class="byline">Meat &amp; Potatoes · 2 December 2026</div>
+    <a class="xlink " href="voters-didnt-reject-ai.html"><span><b>Rather read it straight through?</b> Read the full article, with the ten-item scorecard.</span><span class="go">Open &rarr;</span></a>
+    </header>
+    <h2 class="section no-rule">If you only read one paragraph</h2>
+<p class="lede">On 3 November, Democrats won both houses of Congress. They also won the governor's races in Texas, Ohio and Georgia — three of the biggest states for AI data centers — and in 40 of the 41 towns that voted on a local data center, the data center lost. Two days later, AI stocks had their worst day since the pandemic crash.</p>
+
+  <p>So what does that add up to? Probably less than the headlines suggest, and more than the industry would like. Congress can now investigate AI companies and block things. The biggest thing it can block is the industry's number one wish: a federal law that would cancel the state AI rules already on the books. That law does not exist today. It was written into last year's big budget bill, and the Senate took it out before the bill passed. But Congress can't pass anything the president won't sign unless two-thirds of both chambers vote to override him, and Democrats are well short of that. He also <button class="linkbtn" type="button" data-open="washington" style="font-size:inherit">kept every power he already had</button>. Meanwhile, the real action moved to the states: three new governors and one utility commission in Georgia now have a real say over where data centers get built and who pays for the power they use.</p>
+
+  <p>If you remember one line from this piece, make it this one: <strong>the election changed who can say no. It didn't change who can say yes.</strong></p>
+
+  <p>Saying no means blocking: a town voting down a data center, a governor pausing permits, a Senate committee refusing to let a bill through. Far more people can do that now than a month ago. Saying yes means setting a national rule for AI. That still takes a law, which Congress and the president must both agree to, or the president acting alone by executive order. The election gave nobody new power to do either.</p>
+
+  
+
+  <p>Now the number that complicates the headlines. 56% of voters told exit pollsters that AI and data centers were a major factor in their vote. That is a majority, and for an issue this new it is a lot. It was also the lowest of the five issues the poll asked about: cost of living was 89% and corruption 90%. And the poll asked about AI and data centers together, so it can't tell you whether people were worried about the technology or angry about a building and a bill. The results can. The ballot measures were about data centers, and Georgia's utility commission flipped after six rate rises. The part of the backlash that won elections was the part with a price tag. Keep that in mind, because it changes what happens next.</p>
+
+  
+  </div>
+
+  <section aria-label="The article, square by square">
+    <div class="col"><h2 class="section">Who holds the power now, level by level</h2></div>
+    <div class="board-head">
+      <p>Four rows, from Washington down to your town. Open a row to read the issues decided there. Below them: what it means for you, and the four best objections.</p>
+      <div class="controls"><span class="progress" id="progress" aria-live="polite"></span><button class="btn" type="button" id="toggle-all" aria-pressed="false">Show everything</button></div>
+    </div>
+  <section class="group">
+    <div class="group-label">Who holds the power<span>From Washington down to your town</span></div>
+    <div class="grid cols-1">
+<button class="tile tile-level" type="button" id="t-washington" aria-expanded="false" aria-controls="washington"><span class="level-name"><span class="level-kicker">Federal</span><span class="tile-title">The White House and Congress</span></span><span class="level-mid"><span class="tile-teaser">Congress can now block. The president kept every tool. Neither can pass a law alone.</span><span class="level-inside"><b>Inside</b> A federal override of state AI laws · A national AI law · What the White House can do alone · Hearings and subpoenas</span></span><span class="level-side"><span class="chip v-unchanged">Can block, can't pass</span><span class="tile-open" aria-hidden="true"></span></span></button>
+<section class="card" id="washington" hidden aria-labelledby="h-washington"><h3 class="card-title" id="h-washington">The White House and Congress</h3>
+<h4 class="issue-h">Who gets to make the rules for AI — <span class="verdict v-changed">Changed</span></h4>
+<p><strong>What it is.</strong> For about a year and a half, the AI industry had one political goal above all others: get Congress to pass a law saying states can't regulate how AI is built. Lawyers call this "preemption" — a federal rule that cancels the state ones. It would have wiped out laws already in force in California, Colorado, New York and Texas in a single stroke.</p>
+  <p><strong>What happened.</strong> Congress had already said no twice. The first time, the override was written into last year's budget law, the one known as the One Big Beautiful Bill, and the Senate voted 99 to 1 to strip it out before the bill passed. It never became law. Now, with Democrats running both chambers, it's not coming back before 2029. Democrats want any federal rules to be a floor that states can build on top of, not a ceiling that stops them.</p>
+  <p><strong>What it means for you.</strong> The AI rules that touch your life — whether a program can reject your job application or set your insurance rate without telling you, what a chatbot is allowed to say to your kid — will be written in your state capital, not in Washington, for the rest of the decade. Live in California or Colorado? New rules on automated decisions kick in on 1 January, though Colorado's come with an asterisk: Elon Musk's xAI is challenging the law in federal court, and the state has agreed not to enforce it until a judge has ruled on xAI's request to block it. Live in Texas or Florida? You'll get different ones. There will be fifty rulebooks, and that's the point.</p>
+  <div class="callout"><div class="minilabel">Where this is headed</div><p>More state laws, not fewer. The only way this reverses is in court: the Justice Department is already suing states over their AI laws, and Colorado has paused enforcing its own while that plays out.</p></div>
+<p class="by2028"><span class="minilabel">Where it likely stands by the 2028 election</span>More state laws.</p>
+<h4 class="issue-h">A national AI law — <span class="verdict v-unchanged">Unchanged</span></h4>
+<p><strong>What happened.</strong> There wasn't going to be one under the Republicans. There won't be one under the Democrats either, because the president can veto it. Overriding a veto takes two-thirds of both chambers. With 56 of 100 senators, Democrats would need at least 11 Republicans to join them, and more than two dozen in the House. The reason changed. The result didn't.</p>
+  <p><strong>What it means for you.</strong> Don't wait for Washington to settle what AI can and can't do. It won't — not before 2029 at the earliest, and probably not then. America never passed a big law for the internet, or for social media. The odds are against one for AI too. What could change them is a visible disaster, or job losses nobody can argue with.</p>
+<p class="by2028"><span class="minilabel">Where it likely stands by the 2028 election</span>None before 2029.</p>
+<h4 class="issue-h">What the White House can do by itself — <span class="verdict v-unchanged">Unchanged</span>, and probably louder</h4>
+<p><strong>What it is.</strong> A surprising amount of federal AI policy was never a law at all. It's executive orders and agency rules — things a president can do on his own. The big one, from last December, set up a Justice Department team to sue states over their AI laws and told federal agencies to look for ways to override them.</p>
+  <p><strong>What happened.</strong> Legally, nothing. Congress can't undo an executive order; the most it can do is squeeze the budget. So all of that stays. Politically, something did change: from January, every order faces hearings and a budget fight. One new wrinkle: Stephen Miller became White House chief of staff on 9 November. He has no record on AI, but he does have a long record of pushing presidential power hard against states. With Congress now closed to the administration, lawsuits are the only federal lever left. Expect them to pull it.</p>
+  <p><strong>What it means for you.</strong> For the next two years, two governments will be telling AI companies two different things — your state on one side, federal agencies and courts on the other. Companies will follow the state rules until a judge tells them otherwise. Expect confusion and lawsuits, not clarity.</p>
+<p class="by2028"><span class="minilabel">Where it likely stands by the 2028 election</span>The same powers, used harder.</p>
+<h4 class="issue-h">Hearings and subpoenas — <span class="verdict v-changed">Changed</span></h4>
+<p><strong>What happened.</strong> On 3 January, Democrats take over the committees that can compel people to testify and hand over documents. Senator Ed Markey's line on election night: tech CEOs are going to need to "plant new forests for all of the subpoenas."</p>
+  <p><strong>What it means for you.</strong> From early next year, you'll see the people who run the big AI labs and cloud companies answering questions under oath — about whether their systems are safe, who's responsible when they hurt someone, what they're doing to children, and why your electricity bill went up. Hearings don't make laws. But they make a public record, and state legislatures copy from that record. Of everything in this piece, this is the prediction I'm surest of.</p>
+<p class="by2028"><span class="minilabel">Where it likely stands by the 2028 election</span>Hearings from early 2027.</p>
+</section>
+<button class="tile tile-level" type="button" id="t-states" aria-expanded="false" aria-controls="states"><span class="level-name"><span class="level-kicker">State</span><span class="tile-title">Governors, legislatures and utility commissions</span></span><span class="level-mid"><span class="tile-teaser">This is where the rules now get written, and where data centers now have to ask permission.</span><span class="level-inside"><b>Inside</b> Governors on data centers · Who pays for the power lines · Kids and chatbots</span></span><span class="level-side"><span class="chip v-changed">Stronger</span><span class="tile-open" aria-hidden="true"></span></span></button>
+<section class="card" id="states" hidden aria-labelledby="h-states"><h3 class="card-title" id="h-states">Governors, legislatures and utility commissions</h3>
+<h4 class="issue-h">Data centers: three new governors <span class="verdict v-changed">Changed</span></h4>
+<p>Three new governors won by promising to rein data centers in. In Texas, Gina Hinojosa wants to pause approvals until the legislature acts and end the tax breaks. In Ohio, Amy Acton says: build if you want, but you pay your own grid costs, you use union labor, and you sign an agreement with the community first. In Georgia, Keisha Lance Bottoms wants a pause and a review. Those three states plus Pennsylvania, where Governor Josh Shapiro won re-election after moving from fast-tracking data centers to requiring local approval for them, are where roughly 44% of America's planned data-center capacity is supposed to go. Washington, meanwhile, is as pro-build as ever: federal land, fast permits, no change.</p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 370" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" role="img">
+<rect width="860" height="370" fill="#ece4d4"/>
+<text x="32" y="40" font-size="10" fill="#8B7355" text-anchor="start" font-weight="bold" letter-spacing="0.18em" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif">FIGURE 4</text>
+<text x="32" y="72" font-size="22" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="-0.01em">Where the planned data centers are, and who now governs there</text>
+<text x="32" y="96" font-size="13" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Share of planned US data-center capacity (gigawatts) by state, Wells Fargo estimate.</text>
+<line x1="32" y1="112" x2="828" y2="112" stroke="#1c1813" stroke-width="1.5"/>
+<text x="156" y="153" font-size="14" fill="#1c1813" text-anchor="end" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">Texas</text>
+<rect x="170" y="140" width="284" height="18" fill="#2A4E8C"/>
+<text x="463.5" y="153.5" font-size="14" fill="#1c1813" text-anchor="start" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">27%</text>
+<text x="503.5" y="153" font-size="11" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Gov.-elect Hinojosa: pause approvals, end tax breaks</text>
+<text x="156" y="193" font-size="14" fill="#1c1813" text-anchor="end" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">Georgia</text>
+<rect x="170" y="180" width="74" height="18" fill="#2A4E8C"/>
+<text x="253.5" y="193.5" font-size="14" fill="#1c1813" text-anchor="start" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">7%</text>
+<text x="293.5" y="193" font-size="11" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Gov.-elect Bottoms: pause and review; utility commission flipped</text>
+<text x="156" y="233" font-size="14" fill="#1c1813" text-anchor="end" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">Ohio</text>
+<rect x="170" y="220" width="52" height="18" fill="#2A4E8C"/>
+<text x="232.5" y="233.5" font-size="14" fill="#1c1813" text-anchor="start" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">5%</text>
+<text x="272.5" y="233" font-size="11" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Gov.-elect Acton: build only if you pay your own grid costs</text>
+<text x="156" y="273" font-size="14" fill="#1c1813" text-anchor="end" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">Pennsylvania</text>
+<rect x="170" y="260" width="52" height="18" fill="#2A4E8C"/>
+<text x="232.5" y="273.5" font-size="14" fill="#1c1813" text-anchor="start" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">5%</text>
+<text x="272.5" y="273" font-size="11" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Gov. Shapiro re-elected after tightening data-center rules</text>
+<line x1="170" y1="292" x2="800" y2="292" stroke="#cfc5b0" stroke-width="1"/>
+<rect x="170" y="308" width="12" height="12" fill="#2A4E8C"/>
+<text x="190" y="318" font-size="12" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Four states whose governors ran on limits hold 44% of planned capacity. The other 46 states share 56%.</text>
+<text x="32" y="352" font-size="11" fill="#8a7d68" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0.03em">Source: Wells Fargo via CNBC, 4 Nov 2026. Other estimates put Texas at 25–30% of planned capacity by 2028–30.</text>
+</svg></figure>
+<div class="callout"><div class="minilabel">Where this is headed</div><p>A new price of admission. Ohio's "pay your own way" deal is going to become the template, because it lets a governor say yes without looking like a pushover. Watch what the Texas legislature does in January.</p></div>
+<h4 class="issue-h">Who pays for the power lines — <span class="verdict v-changed">Changed</span> in Georgia, <span class="verdict v-early">Too early</span> elsewhere</h4>
+<p><strong>What it is.</strong> Every state has a commission — usually a handful of people most voters have never heard of — that decides what your utility can charge you. One of its jobs is to decide whether a huge new customer pays for the power lines and plants it needs, or whether everyone's bill goes up a little to cover it.</p>
+  <p><strong>What happened.</strong> Georgia's commission flipped to Democratic control for the first time in about 30 years, after six rate increases in two years. The winner ran on one promise: make data centers pay their fair share. No other state had its commission on the ballot. But every commissioner in America just watched Georgia's lose their jobs over power bills, and they got the message. The shift was already under way: by May, 23 states had approved at least one rule of this kind. In the weeks around the election, Florida's regulators sent a utility's data-center plan back for not showing that large customers would cover their full costs, and North Carolina's set separate rates for the biggest data centers.</p>
+  <p><strong>What it means for you.</strong> Rules that make data centers cover their own costs will spread to most states by the end of next year. That stops your bill from going up <em>further</em> because of new data centers. It doesn't give you back what you've already paid. For the industry it is a real cost. Companies that used to share the bill for new lines and plants with every customer will carry it themselves, which makes building slower and more expensive, most of all for the smaller builders that borrow to build.</p>
+<p class="by2028"><span class="minilabel">Where it likely stands by the 2028 election</span>Pay-your-own-way rules spread to most states by the end of 2027.</p>
+<h4 class="issue-h">Kids and chatbots — <span class="verdict v-early">Too early</span>, but moving</h4>
+<p><strong>What happened.</strong> This is the one AI issue where both parties and most voters agree. States will pass laws limiting kids' access to AI chatbots next year, the same way they did for social media. In Washington, a kids'-online-safety package is the only AI bill with any real chance in the next two years. Watch for a trade. The AI industry may offer to back that package only if the same bill also cancels state AI laws, which is the override it couldn't pass on its own.</p>
+  <p><strong>What it means for you.</strong> If you have kids, expect age checks and limits on AI companions and chatbots in your state within a year or two. And expect a fight about privacy, because proving someone is a child means every adult has to prove their age too.</p>
+<p class="by2028"><span class="minilabel">Where it likely stands by the 2028 election</span>State laws in 2027.</p>
+</section>
+<button class="tile tile-level" type="button" id="t-local-voters" aria-expanded="false" aria-controls="local-voters"><span class="level-name"><span class="level-kicker">Local</span><span class="tile-title">Voters in towns and counties</span></span><span class="level-mid"><span class="tile-teaser">Forty-one places voted on a data center. Forty voted against.</span><span class="level-inside"><b>Inside</b> Data centers on the ballot</span></span><span class="level-side"><span class="chip v-changed">Stronger</span><span class="tile-open" aria-hidden="true"></span></span></button>
+<section class="card" id="local-voters" hidden aria-labelledby="h-local-voters"><h3 class="card-title" id="h-local-voters">Voters in towns and counties</h3>
+<h4 class="issue-h">Data centers — <span class="verdict v-changed">Changed</span> where you live, <span class="verdict v-unchanged">Unchanged</span> in Washington</h4>
+<p><strong>What it is.</strong> Data centers are the giant buildings full of computers that AI actually runs on. To give you a sense of scale: one that Meta wants to build in Piqua, Ohio — a town of 20,000 people — would draw up to 1.4 gigawatts. Running flat out, that is about as much electricity as a million American homes use.</p>
+  <p><strong>What happened.</strong> Forty-one towns and counties voted on data centers on 3 November. Forty of them voted against. Every measure to restrict them passed. Every measure to welcome them failed. Piqua wrote a ban into its city charter with two-thirds of the vote.</p>
+
+  <figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" role="img">
+<rect width="860" height="520" fill="#ece4d4"/>
+<text x="32" y="40" font-size="10" fill="#8B7355" text-anchor="start" font-weight="bold" letter-spacing="0.18em" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif">FIGURE 3</text>
+<text x="32" y="72" font-size="22" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="-0.01em">Forty-one local votes on data centers. Forty went against them.</text>
+<text x="32" y="96" font-size="13" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Every local data-center ballot measure decided on 3 November, across 10 states.</text>
+<line x1="32" y1="112" x2="828" y2="112" stroke="#1c1813" stroke-width="1.5"/>
+<rect x="32" y="140" width="30" height="30" fill="#2A4E8C"/>
+<rect x="68" y="140" width="30" height="30" fill="#2A4E8C"/>
+<rect x="104" y="140" width="30" height="30" fill="#2A4E8C"/>
+<rect x="140" y="140" width="30" height="30" fill="#2A4E8C"/>
+<rect x="176" y="140" width="30" height="30" fill="#2A4E8C"/>
+<rect x="212" y="140" width="30" height="30" fill="#2A4E8C"/>
+<rect x="248" y="140" width="30" height="30" fill="#2A4E8C"/>
+<rect x="284" y="140" width="30" height="30" fill="#2A4E8C"/>
+<rect x="320" y="140" width="30" height="30" fill="#2A4E8C"/>
+<rect x="356" y="140" width="30" height="30" fill="#2A4E8C"/>
+<rect x="392" y="140" width="30" height="30" fill="#2A4E8C"/>
+<rect x="428" y="140" width="30" height="30" fill="#2A4E8C"/>
+<rect x="464" y="140" width="30" height="30" fill="#2A4E8C"/>
+<rect x="500" y="140" width="30" height="30" fill="#2A4E8C"/>
+<rect x="32" y="176" width="30" height="30" fill="#2A4E8C"/>
+<rect x="68" y="176" width="30" height="30" fill="#2A4E8C"/>
+<rect x="104" y="176" width="30" height="30" fill="#2A4E8C"/>
+<rect x="140" y="176" width="30" height="30" fill="#2A4E8C"/>
+<rect x="176" y="176" width="30" height="30" fill="#2A4E8C"/>
+<rect x="212" y="176" width="30" height="30" fill="#2A4E8C"/>
+<rect x="248" y="176" width="30" height="30" fill="#2A4E8C"/>
+<rect x="284" y="176" width="30" height="30" fill="#2A4E8C"/>
+<rect x="320" y="176" width="30" height="30" fill="#2A4E8C"/>
+<rect x="356" y="176" width="30" height="30" fill="#2A4E8C"/>
+<rect x="392" y="176" width="30" height="30" fill="#2A4E8C"/>
+<rect x="428" y="176" width="30" height="30" fill="#2A4E8C"/>
+<rect x="464" y="176" width="30" height="30" fill="#2A4E8C"/>
+<rect x="500" y="176" width="30" height="30" fill="none" stroke="#2A4E8C" stroke-width="2"/>
+<line x1="506" y1="182" x2="524" y2="200" stroke="#2A4E8C" stroke-width="2"/><line x1="524" y1="182" x2="506" y2="200" stroke="#2A4E8C" stroke-width="2"/>
+<rect x="32" y="212" width="30" height="30" fill="none" stroke="#2A4E8C" stroke-width="2"/>
+<line x1="38" y1="218" x2="56" y2="236" stroke="#2A4E8C" stroke-width="2"/><line x1="56" y1="218" x2="38" y2="236" stroke="#2A4E8C" stroke-width="2"/>
+<rect x="68" y="212" width="30" height="30" fill="none" stroke="#2A4E8C" stroke-width="2"/>
+<line x1="74" y1="218" x2="92" y2="236" stroke="#2A4E8C" stroke-width="2"/><line x1="92" y1="218" x2="74" y2="236" stroke="#2A4E8C" stroke-width="2"/>
+<rect x="104" y="212" width="30" height="30" fill="none" stroke="#2A4E8C" stroke-width="2"/>
+<line x1="110" y1="218" x2="128" y2="236" stroke="#2A4E8C" stroke-width="2"/><line x1="128" y1="218" x2="110" y2="236" stroke="#2A4E8C" stroke-width="2"/>
+<rect x="140" y="212" width="30" height="30" fill="none" stroke="#2A4E8C" stroke-width="2"/>
+<line x1="146" y1="218" x2="164" y2="236" stroke="#2A4E8C" stroke-width="2"/><line x1="164" y1="218" x2="146" y2="236" stroke="#2A4E8C" stroke-width="2"/>
+<rect x="176" y="212" width="30" height="30" fill="none" stroke="#2A4E8C" stroke-width="2"/>
+<line x1="182" y1="218" x2="200" y2="236" stroke="#2A4E8C" stroke-width="2"/><line x1="200" y1="218" x2="182" y2="236" stroke="#2A4E8C" stroke-width="2"/>
+<rect x="212" y="212" width="30" height="30" fill="none" stroke="#2A4E8C" stroke-width="2"/>
+<line x1="218" y1="218" x2="236" y2="236" stroke="#2A4E8C" stroke-width="2"/><line x1="236" y1="218" x2="218" y2="236" stroke="#2A4E8C" stroke-width="2"/>
+<rect x="248" y="212" width="30" height="30" fill="none" stroke="#2A4E8C" stroke-width="2"/>
+<line x1="254" y1="218" x2="272" y2="236" stroke="#2A4E8C" stroke-width="2"/><line x1="272" y1="218" x2="254" y2="236" stroke="#2A4E8C" stroke-width="2"/>
+<rect x="284" y="212" width="30" height="30" fill="none" stroke="#2A4E8C" stroke-width="2"/>
+<line x1="290" y1="218" x2="308" y2="236" stroke="#2A4E8C" stroke-width="2"/><line x1="308" y1="218" x2="290" y2="236" stroke="#2A4E8C" stroke-width="2"/>
+<rect x="320" y="212" width="30" height="30" fill="none" stroke="#2A4E8C" stroke-width="2"/>
+<line x1="326" y1="218" x2="344" y2="236" stroke="#2A4E8C" stroke-width="2"/><line x1="344" y1="218" x2="326" y2="236" stroke="#2A4E8C" stroke-width="2"/>
+<rect x="356" y="212" width="30" height="30" fill="none" stroke="#2A4E8C" stroke-width="2"/>
+<line x1="362" y1="218" x2="380" y2="236" stroke="#2A4E8C" stroke-width="2"/><line x1="380" y1="218" x2="362" y2="236" stroke="#2A4E8C" stroke-width="2"/>
+<rect x="392" y="212" width="30" height="30" fill="none" stroke="#2A4E8C" stroke-width="2"/>
+<line x1="398" y1="218" x2="416" y2="236" stroke="#2A4E8C" stroke-width="2"/><line x1="416" y1="218" x2="398" y2="236" stroke="#2A4E8C" stroke-width="2"/>
+<rect x="428" y="212" width="30" height="30" fill="none" stroke="#2A4E8C" stroke-width="2"/>
+<line x1="434" y1="218" x2="452" y2="236" stroke="#2A4E8C" stroke-width="2"/><line x1="452" y1="218" x2="434" y2="236" stroke="#2A4E8C" stroke-width="2"/>
+<rect x="464" y="212" width="30" height="30" fill="none" stroke="#b0463a" stroke-width="2"/>
+<rect x="566" y="140" width="16" height="16" fill="#2A4E8C"/>
+<text x="592" y="153" font-size="14" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">27 restrictions passed</text>
+<text x="592" y="171" font-size="11" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">5 full bans, 12 partial bans, 3</text>
+<text x="592" y="185" font-size="11" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">moratoriums, zoning and voter-approval</text>
+<text x="592" y="199" font-size="11" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">rules</text>
+<rect x="566" y="204" width="16" height="16" fill="none" stroke="#2A4E8C" stroke-width="2"/><line x1="569" y1="207" x2="579" y2="217" stroke="#2A4E8C" stroke-width="2"/><line x1="579" y1="207" x2="569" y2="217" stroke="#2A4E8C" stroke-width="2"/>
+<text x="592" y="217" font-size="14" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">13 pro-development measures failed</text>
+<text x="592" y="235" font-size="11" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Approvals, easements and statements of</text>
+<text x="592" y="249" font-size="11" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">support, all rejected</text>
+<rect x="566" y="268" width="16" height="16" fill="none" stroke="#b0463a" stroke-width="2"/>
+<text x="592" y="281" font-size="14" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">1 exception</text>
+<text x="592" y="299" font-size="11" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Harwood, ND rejected an added review for</text>
+<text x="592" y="313" font-size="11" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">industrial projects</text>
+<line x1="32" y1="360" x2="828" y2="360" stroke="#cfc5b0" stroke-width="1"/>
+<text x="32" y="406" font-size="34" fill="#b0463a" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">21</text>
+<text x="32" y="428" font-size="11" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">of the 41 were in Ohio. Data centers lost</text>
+<text x="32" y="443" font-size="11" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">every one.</text>
+<text x="304" y="406" font-size="34" fill="#b0463a" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">67%</text>
+<text x="304" y="428" font-size="11" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">for a charter ban in Piqua, Ohio, site of a</text>
+<text x="304" y="443" font-size="11" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">planned 1.4GW Meta campus.</text>
+<text x="576" y="406" font-size="34" fill="#b0463a" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">82%</text>
+<text x="576" y="428" font-size="11" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">the largest margin, Wells, Maine, 180-day</text>
+<text x="576" y="443" font-size="11" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">moratorium.</text>
+<text x="32" y="502" font-size="11" fill="#8a7d68" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0.03em">Sources: Ballotpedia, as analysed by CNBC and Reuters; State Capital Lobbyist tracker; Semafor. Unofficial results.</text>
+</svg></figure>
+
+  
+
+  
+
+  <p><strong>What it means for you.</strong> If someone wants to build a data center near you, your odds of stopping it just got a lot better — there's now a template and a track record. If you're hoping AI gets cheaper and better quickly, this slows that down: fewer sites, higher costs, longer waits. The building doesn't stop; there's far too much money behind it. But it shifts toward companies rich enough to build their own power plants, and toward states that didn't vote this way, or haven't yet.</p>
+  
+<p class="by2028"><span class="minilabel">Where it likely stands by the 2028 election</span>Locally: pay the full cost or don't build. Federally: still pro-build.</p>
+</section>
+<button class="tile tile-level" type="button" id="t-nobodys-lever" aria-expanded="false" aria-controls="nobodys-lever"><span class="level-name"><span class="level-kicker">No level</span><span class="tile-title">Nobody's lever</span></span><span class="level-mid"><span class="tile-teaser">What you feel in your wallet. No level of government moved these.</span><span class="level-inside"><b>Inside</b> Your electricity bill · AI and your job · Money, markets and the "AI bubble"</span></span><span class="level-side"><span class="chip v-early">Not moved</span><span class="tile-open" aria-hidden="true"></span></span></button>
+<section class="card" id="nobodys-lever" hidden aria-labelledby="h-nobodys-lever"><h3 class="card-title" id="h-nobodys-lever">Nobody's lever</h3>
+<h4 class="issue-h">Your electricity bill — <span class="verdict v-unchanged">Unchanged</span> (sorry)</h4>
+<p><strong>Why.</strong> This one needs a short explanation, because it's the part most people get wrong. In Ohio, Pennsylvania, Virginia and much of the Midwest, your bill went up because of an auction. The regional grid pays power plants years in advance to promise they'll be available. Between 2024 and 2025, those auction prices rose nearly tenfold — not because data centers were using the power yet, but because forecasters said they would. Think of a landlord raising everyone's rent today because a big tenant <em>says</em> it's moving in next year.</p>
+
+  <figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" role="img">
+<rect width="860" height="400" fill="#ece4d4"/>
+<text x="32" y="40" font-size="10" fill="#8B7355" text-anchor="start" font-weight="bold" letter-spacing="0.18em" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif">FIGURE 5</text>
+<text x="32" y="72" font-size="22" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="-0.01em">Why your electricity bill won’t fall because of an election</text>
+<text x="32" y="96" font-size="13" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">The grid pays power plants three years in advance. Prices already set can’t be unset.</text>
+<line x1="32" y1="112" x2="828" y2="112" stroke="#1c1813" stroke-width="1.5"/>
+<line x1="60" y1="215" x2="800" y2="215" stroke="#1c1813" stroke-width="1.5"/>
+<line x1="60.0" y1="209" x2="60.0" y2="221" stroke="#1c1813" stroke-width="1.5"/>
+<text x="60.0" y="239" font-size="12" fill="#1c1813" text-anchor="middle" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">2024</text>
+<line x1="208.0" y1="209" x2="208.0" y2="221" stroke="#1c1813" stroke-width="1.5"/>
+<text x="208.0" y="239" font-size="12" fill="#1c1813" text-anchor="middle" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">2025</text>
+<line x1="356.0" y1="209" x2="356.0" y2="221" stroke="#1c1813" stroke-width="1.5"/>
+<text x="356.0" y="239" font-size="12" fill="#1c1813" text-anchor="middle" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">2026</text>
+<line x1="504.0" y1="209" x2="504.0" y2="221" stroke="#1c1813" stroke-width="1.5"/>
+<text x="504.0" y="239" font-size="12" fill="#1c1813" text-anchor="middle" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">2027</text>
+<line x1="652.0" y1="209" x2="652.0" y2="221" stroke="#1c1813" stroke-width="1.5"/>
+<text x="652.0" y="239" font-size="12" fill="#1c1813" text-anchor="middle" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">2028</text>
+<line x1="800.0" y1="209" x2="800.0" y2="221" stroke="#1c1813" stroke-width="1.5"/>
+<text x="800.0" y="239" font-size="12" fill="#1c1813" text-anchor="middle" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">2029</text>
+<path d="M74.8 175 v-10 h222.0 v10" fill="none" stroke="#b0463a" stroke-width="1.5"/>
+<text x="185.8" y="155" font-size="12" fill="#1c1813" text-anchor="middle" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Capacity auctions clear</text>
+<text x="185.8" y="139" font-size="11" fill="#4A4840" text-anchor="middle" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Prices rise nearly tenfold on forecast data-center demand</text>
+<line x1="481.8" y1="185" x2="481.8" y2="265" stroke="#b0463a" stroke-width="1.5" stroke-dasharray="3,3"/>
+<text x="481.8" y="177" font-size="11" fill="#b0463a" text-anchor="middle" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">3 Nov 2026</text>
+<path d="M282.0 270 v10 h444.0 v-10" fill="none" stroke="#2A4E8C" stroke-width="1.5"/>
+<text x="504.0" y="301" font-size="12" fill="#1c1813" text-anchor="middle" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Delivery years already priced — locked through mid-2028</text>
+<text x="504.0" y="317" font-size="11" fill="#4A4840" text-anchor="middle" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">No governor or commission can unwind a cleared auction</text>
+<path d="M666.8 175 v-10 h118.40000000000009 v10" fill="none" stroke="#2A4E8C" stroke-width="1.5"/>
+<text x="726.0" y="155" font-size="12" fill="#1c1813" text-anchor="middle" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Where the election bites</text>
+<text x="726.0" y="139" font-size="11" fill="#4A4840" text-anchor="middle" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">New “pay your own way” tariffs and the next auctions</text>
+<text x="32" y="352" font-size="11" fill="#5A5852" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Residential prices: up more than 10% nationally since 2024, more than 20% in Ohio. Dallas Fed: data centers added ~7% to wholesale prices, up to 15% locally.</text>
+<text x="32" y="382" font-size="11" fill="#8a7d68" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0.03em">Sources: FactCheck.org on PJM capacity prices; EIA via Reuters; Federal Reserve Bank of Dallas working paper (2026).</text>
+</svg></figure>
+
+  <p><strong>What it means for you.</strong> No governor can undo an auction that already happened. Those prices are locked in through 2028. Expect no relief before then. After that it depends on the next auctions and the new pay-your-own-way rules, which is where the election can make a difference. It does nothing to the bill arriving in December. Anyone promising you a lower bill by next summer is either confused or selling something.</p>
+<p class="by2028"><span class="minilabel">Where it likely stands by the 2028 election</span>High through 2028.</p>
+<h4 class="issue-h">AI and your job — <span class="verdict v-early">Too early</span></h4>
+<p><strong>What happened.</strong> Democrats will hold hearings and propose things: retraining, better unemployment support, worker protections. None of it becomes law without the president. And here's the honest state of the evidence: so far, the mass job losses people fear from AI have not appeared in the national unemployment numbers. That doesn't mean nobody has lost a job to AI. It means the losses, if they are happening, are still too small or too scattered to move the national figure.</p>
+  <p><strong>What it means for you.</strong> Nothing about your job changes because of this election. What <em>would</em> change the politics fast — and across party lines, since senators as different as Josh Hawley and Bernie Sanders already sound alike on this — is if job losses show up unmistakably in the data next year. Nobody knows whether they will. Including me.</p>
+<p class="by2028"><span class="minilabel">Where it likely stands by the 2028 election</span>Depends on the data.</p>
+<h4 class="issue-h">Money, markets and the "AI bubble" — <span class="verdict v-early">Too early</span></h4>
+<p><strong>What happened.</strong> The AI industry's political fund spent over $100 million this cycle and lost its biggest bet. More telling: "backed by the AI industry" became an attack ad that worked. The industry's fund and the rival funds that back tighter AI rules all say they'll keep spending through 2028. Then on Thursday 5 November the S&amp;P 500 fell 4.4% and chip stocks fell 12%, their worst day since March 2020. The next day clawed back about a third of the losses.</p>
+
+  <figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" role="img">
+<rect width="860" height="440" fill="#ece4d4"/>
+<text x="32" y="40" font-size="10" fill="#8B7355" text-anchor="start" font-weight="bold" letter-spacing="0.18em" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif">FIGURE 6</text>
+<text x="32" y="72" font-size="22" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="-0.01em">Thursday, 5 November: the worst second day after a midterm in a century</text>
+<text x="32" y="96" font-size="13" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">One-day change, 5 Nov 2026. Two days earlier Democrats won Congress; investors priced a slower data-center buildout.</text>
+<line x1="32" y1="112" x2="828" y2="112" stroke="#1c1813" stroke-width="1.5"/>
+<line x1="60" y1="150" x2="800" y2="150" stroke="#1c1813" stroke-width="1.5"/>
+<rect x="90" y="150" width="72" height="31" fill="#2A4E8C"/>
+<text x="126.0" y="198.6" font-size="14" fill="#1c1813" text-anchor="middle" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">-3.4%</text>
+<text x="126.0" y="140" font-size="12" fill="#1c1813" text-anchor="middle" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">Dow</text>
+<rect x="212" y="150" width="72" height="40" fill="#2A4E8C"/>
+<text x="248.0" y="207.6" font-size="14" fill="#1c1813" text-anchor="middle" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">-4.4%</text>
+<text x="248.0" y="140" font-size="12" fill="#1c1813" text-anchor="middle" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">S&amp;P 500</text>
+<rect x="334" y="150" width="72" height="50" fill="#2A4E8C"/>
+<text x="370.0" y="217.5" font-size="14" fill="#1c1813" text-anchor="middle" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">-5.5%</text>
+<text x="370.0" y="140" font-size="12" fill="#1c1813" text-anchor="middle" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">Nasdaq</text>
+<rect x="456" y="150" width="72" height="84" fill="#b0463a"/>
+<text x="492.0" y="251.7" font-size="14" fill="#1c1813" text-anchor="middle" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">-9.3%</text>
+<text x="492.0" y="140" font-size="12" fill="#1c1813" text-anchor="middle" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">Nvidia</text>
+<rect x="578" y="150" width="72" height="111" fill="#b0463a"/>
+<text x="614.0" y="278.7" font-size="14" fill="#1c1813" text-anchor="middle" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">-12.3%</text>
+<text x="614.0" y="140" font-size="12" fill="#1c1813" text-anchor="middle" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">Semiconductor index</text>
+<rect x="700" y="150" width="72" height="156" fill="#b0463a"/>
+<text x="736.0" y="323.70000000000005" font-size="14" fill="#1c1813" text-anchor="middle" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">-17.3%</text>
+<text x="736.0" y="140" font-size="12" fill="#1c1813" text-anchor="middle" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">AMD</text>
+<text x="32" y="392" font-size="11" fill="#5A5852" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Context: the S&amp;P ended the day 6% below its record; the average year since 2000 has a 16% peak-to-trough fall. Friday recovered about a third.</text>
+<text x="32" y="422" font-size="11" fill="#8a7d68" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0.03em">Sources: CNBC; Schwab; CFR. Semiconductor index = Philadelphia Semiconductor Index (SOX).</text>
+</svg></figure>
+
+  <p><strong>What it means for you.</strong> If you own an index fund, you own this. Nvidia alone is about 8% of the S&amp;P 500, and eight AI-heavy companies make up more than a third of it. But two bad days aren't a verdict. What would be: the big cloud companies cutting their 2027 spending plans in January and blaming permits and power. Watch for that. Ignore the rest.</p>
+<p class="by2028"><span class="minilabel">Where it likely stands by the 2028 election</span>Unknown.</p>
+</section>
+    </div>
+  </section>
+  <section class="group">
+    <div class="group-label">What it means for you<span>Depending on who you are</span></div>
+    <div class="grid cols-4">
+<button class="tile" type="button" id="t-bill-payer" aria-expanded="false" aria-controls="bill-payer"><span class="tile-title">You pay an electricity bill</span><span class="tile-teaser">In the eastern or midwestern US.</span><span class="tile-foot"><span class="tile-chips"></span><span class="tile-open" aria-hidden="true"></span></span></button>
+<section class="card" id="bill-payer" hidden aria-labelledby="h-bill-payer"><h3 class="card-title" id="h-bill-payer">You pay an electricity bill</h3>
+<p><strong>You pay an electricity bill in the eastern or midwestern US.</strong> Your bill stays high through 2028 no matter who won. What changed is that regulators will now make <em>new</em> data centers pay their own way, so it stops getting worse for that reason. If you want to do something, your state's utility commission is the place — Georgia just showed those people can be voted out.</p>
+<p class="related"><span class="minilabel">Go deeper</span><button class="linkbtn" type="button" data-open="nobodys-lever">Nobody's lever</button><button class="linkbtn" type="button" data-open="states">Governors, legislatures and utility commissions</button></p>
+</section>
+<button class="tile" type="button" id="t-neighbor" aria-expanded="false" aria-controls="neighbor"><span class="tile-title">A data center is proposed near you</span><span class="tile-teaser">Your odds of stopping it just improved.</span><span class="tile-foot"><span class="tile-chips"></span><span class="tile-open" aria-hidden="true"></span></span></button>
+<section class="card" id="neighbor" hidden aria-labelledby="h-neighbor"><h3 class="card-title" id="h-neighbor">A data center is proposed near you</h3>
+<p><strong>Someone wants to build a data center near you.</strong> Your odds are better than they were before the election. Forty out of forty-one is a template. Look up what Piqua, Ohio did, and the Maine towns of Peru and Wells — charter bans and six-month pauses that passed with 67% to 82% of the vote.</p>
+<p class="related"><span class="minilabel">Go deeper</span><button class="linkbtn" type="button" data-open="local-voters">Voters in towns and counties</button></p>
+</section>
+<button class="tile" type="button" id="t-office-worker" aria-expanded="false" aria-controls="office-worker"><span class="tile-title">You work in an office job</span><span class="tile-teaser">The kind AI is supposedly coming for.</span><span class="tile-foot"><span class="tile-chips"></span><span class="tile-open" aria-hidden="true"></span></span></button>
+<section class="card" id="office-worker" hidden aria-labelledby="h-office-worker"><h3 class="card-title" id="h-office-worker">You work in an office job</h3>
+<p><strong>You work in an office job that AI is supposedly coming for.</strong> Nothing changed. The hearings will be about you; the laws won't exist. Your state is more likely to act than Congress is, and only if the unemployment numbers turn.</p>
+<p class="related"><span class="minilabel">Go deeper</span><button class="linkbtn" type="button" data-open="nobodys-lever">Nobody's lever</button><button class="linkbtn" type="button" data-open="washington">The White House and Congress</button></p>
+</section>
+<button class="tile" type="button" id="t-business" aria-expanded="false" aria-controls="business"><span class="tile-title">You run a business that uses AI</span><span class="tile-teaser">Hiring software, service bots, anything that prices or lends.</span><span class="tile-foot"><span class="tile-chips"></span><span class="tile-open" aria-hidden="true"></span></span></button>
+<section class="card" id="business" hidden aria-labelledby="h-business"><h3 class="card-title" id="h-business">You run a business that uses AI</h3>
+<p><strong>You run a business that uses AI</strong> — hiring software, customer-service bots, anything that prices or lends. Your compliance work just became permanent. California's and Colorado's rules on automated decisions start on 1 January. Colorado's are under a federal court challenge from xAI and won't be enforced until a judge rules on it, but the start date hasn't moved. The hope that Washington would override them is gone for two years. Every law firm's post-election note says the same thing: keep complying with state rules.</p>
+<p class="related"><span class="minilabel">Go deeper</span><button class="linkbtn" type="button" data-open="washington">The White House and Congress</button></p>
+</section>
+<button class="tile" type="button" id="t-ai-builder" aria-expanded="false" aria-controls="ai-builder"><span class="tile-title">You build or sell AI</span><span class="tile-teaser">Fifty states, a hostile Congress and a friendly White House.</span><span class="tile-foot"><span class="tile-chips"></span><span class="tile-open" aria-hidden="true"></span></span></button>
+<section class="card" id="ai-builder" hidden aria-labelledby="h-ai-builder"><h3 class="card-title" id="h-ai-builder">You build or sell AI</h3>
+<p><strong>You build or sell AI.</strong> You now answer to fifty states and a hostile Congress, with a friendly White House whose only tool is lawsuits. Plan for hearings next year. Plan for the cost of building data centers to rise. The companies that pay full price for their power and sign community agreements will keep building. The ones that don't will spend two years testifying.</p>
+<p class="related"><span class="minilabel">Go deeper</span><button class="linkbtn" type="button" data-open="washington">The White House and Congress</button><button class="linkbtn" type="button" data-open="local-voters">Voters in towns and counties</button></p>
+</section>
+<button class="tile" type="button" id="t-investor" aria-expanded="false" aria-controls="investor"><span class="tile-title">You invest</span><span class="tile-teaser">One selloff sorted companies into two piles.</span><span class="tile-foot"><span class="tile-chips"></span><span class="tile-open" aria-hidden="true"></span></span></button>
+<section class="card" id="investor" hidden aria-labelledby="h-investor"><h3 class="card-title" id="h-investor">You invest</h3>
+<p><strong>You invest.</strong> The 5 November selloff sorted companies into two piles. The big cloud providers that can fund their own power plants held up. The smaller, specialist data-center builders got hit hard, and their borrowing costs went up. That gap is probably real. Whether the whole AI trade is in trouble is not something two trading days can tell you.</p>
+<p class="related"><span class="minilabel">Go deeper</span><button class="linkbtn" type="button" data-open="nobodys-lever">Nobody's lever</button></p>
+</section>
+<button class="tile" type="button" id="t-parent" aria-expanded="false" aria-controls="parent"><span class="tile-title">You're a parent</span><span class="tile-teaser">Age limits on chatbots are coming to your state.</span><span class="tile-foot"><span class="tile-chips"></span><span class="tile-open" aria-hidden="true"></span></span></button>
+<section class="card" id="parent" hidden aria-labelledby="h-parent"><h3 class="card-title" id="h-parent">You're a parent</h3>
+<p><strong>You're a parent.</strong> Age limits on chatbots are coming to your state, probably next year. The fight to watch is over privacy — specifically, whether proving kids are kids means everyone has to prove their age.</p>
+<p class="related"><span class="minilabel">Go deeper</span><button class="linkbtn" type="button" data-open="states">Governors, legislatures and utility commissions</button></p>
+</section>
+    </div>
+  </section>
+  <section class="group">
+    <div class="group-label">The other side<span>Four objections, each with the counter</span></div>
+    <div class="grid cols-4">
+<button class="tile" type="button" id="t-voters-rejected-ai" aria-expanded="false" aria-controls="voters-rejected-ai"><span class="tile-title">"Voters rejected AI."</span><span class="tile-teaser">AI ranked last of every issue the exit poll asked about.</span><span class="tile-foot"><span class="tile-chips"></span><span class="tile-open" aria-hidden="true"></span></span></button>
+<section class="card" id="voters-rejected-ai" hidden aria-labelledby="h-voters-rejected-ai"><h3 class="card-title" id="h-voters-rejected-ai">The other side</h3>
+<div class="qa">
+    <div class="q">"Come on. Voters rejected AI."</div>
+    <div class="ans like"><div class="ans-label">The counter</div><div class="ans-text">A majority, 56%, said AI and data centers were a major factor, so the worry is real. But that was the lowest of the five issues asked, against 89% for the cost of living, and what voters actually voted down was a surcharge and a very large building. Fix the bill and much of that coalition probably goes home.</div></div>
+  </div>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 445" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" role="img">
+<rect width="860" height="445" fill="#ece4d4"/>
+<text x="32" y="40" font-size="10" fill="#8B7355" text-anchor="start" font-weight="bold" letter-spacing="0.18em" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif">FIGURE 2</text>
+<text x="32" y="72" font-size="22" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="-0.01em">AI was a factor for 56% of voters. It still ranked last.</text>
+<text x="32" y="96" font-size="13" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Share of voters calling each issue a “crucial or major factor” in their House vote, NBC News / SSRS exit poll.</text>
+<line x1="32" y1="112" x2="828" y2="112" stroke="#1c1813" stroke-width="1.5"/>
+<text x="236" y="158" font-size="14" fill="#1c1813" text-anchor="end" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">Government corruption</text>
+<rect x="250" y="145" width="477" height="18" fill="#2A4E8C"/>
+<text x="737.0" y="158.5" font-size="14" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">90%</text>
+<text x="236" y="200" font-size="14" fill="#1c1813" text-anchor="end" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">Cost of living</text>
+<rect x="250" y="187" width="472" height="18" fill="#2A4E8C"/>
+<text x="731.7" y="200.5" font-size="14" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">89%</text>
+<text x="236" y="242" font-size="14" fill="#1c1813" text-anchor="end" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">The war in Iran</text>
+<rect x="250" y="229" width="392" height="18" fill="#2A4E8C"/>
+<text x="652.2" y="242.5" font-size="14" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">74%</text>
+<text x="236" y="284" font-size="14" fill="#1c1813" text-anchor="end" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">Immigration enforcement</text>
+<rect x="250" y="271" width="387" height="18" fill="#2A4E8C"/>
+<text x="646.9" y="284.5" font-size="14" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">73%</text>
+<text x="236" y="326" font-size="14" fill="#1c1813" text-anchor="end" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">AI and data centers</text>
+<rect x="250" y="313" width="297" height="18" fill="#b0463a"/>
+<text x="556.8" y="326.5" font-size="14" fill="#1c1813" text-anchor="start" font-weight="bold" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">56%</text>
+<line x1="250" y1="345" x2="780" y2="345" stroke="#cfc5b0" stroke-width="1"/>
+<text x="250.0" y="363" font-size="10" fill="#8B7355" text-anchor="middle" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">0%</text>
+<text x="382.5" y="363" font-size="10" fill="#8B7355" text-anchor="middle" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">25%</text>
+<text x="515.0" y="363" font-size="10" fill="#8B7355" text-anchor="middle" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">50%</text>
+<text x="647.5" y="363" font-size="10" fill="#8B7355" text-anchor="middle" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">75%</text>
+<text x="780.0" y="363" font-size="10" fill="#8B7355" text-anchor="middle" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">100%</text>
+<text x="32" y="395" font-size="12" fill="#5A5852" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Of the 56%, roughly two-thirds were Democrats and one-third Republicans. 44% said AI was a minor factor or none.</text>
+<text x="32" y="427" font-size="11" fill="#8a7d68" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0.03em">Source: NBC News / SSRS exit poll, 3 Nov 2026, as reported by The Decoder and The Conversation.</text>
+</svg></figure>
+</section>
+<button class="tile" type="button" id="t-states-won" aria-expanded="false" aria-controls="states-won"><span class="tile-title">"The states have won."</span><span class="tile-teaser">By default, not by design.</span><span class="tile-foot"><span class="tile-chips"></span><span class="tile-open" aria-hidden="true"></span></span></button>
+<section class="card" id="states-won" hidden aria-labelledby="h-states-won"><h3 class="card-title" id="h-states-won">The other side</h3>
+<div class="qa">
+    <div class="q">"The states have won."</div>
+    <div class="ans like"><div class="ans-label">The counter</div><div class="ans-text">The states won because Washington is stuck. Nobody decided they should be in charge, and that can be undone two ways. If Republicans win the White House and both chambers in 2028, they could try again inside a budget bill, which can pass the Senate with a simple majority where most bills need 60 votes. The courts could act sooner: the Justice Department is already suing states over their AI laws, and Colorado has paused enforcing its own while that plays out.</div></div>
+  </div>
+</section>
+<button class="tile" type="button" id="t-boom-over" aria-expanded="false" aria-controls="boom-over"><span class="tile-title">"The data-center boom is over."</span><span class="tile-teaser">Forty bans is 0.2% of America's towns and counties.</span><span class="tile-foot"><span class="tile-chips"></span><span class="tile-open" aria-hidden="true"></span></span></button>
+<section class="card" id="boom-over" hidden aria-labelledby="h-boom-over"><h3 class="card-title" id="h-boom-over">The other side</h3>
+<div class="qa">
+    <div class="q">"The data-center boom is over."</div>
+    <div class="ans like"><div class="ans-label">The counter</div><div class="ans-text">Forty bans is 0.2% of America's towns and counties. The cloud giants' shares <em>rose</em> on the day chip stocks crashed. Texas's new governor has already softened "ban" to "partnership" — and it's not obvious she can legally stop private construction anyway.</div></div>
+  </div>
+</section>
+<button class="tile" type="button" id="t-bubble-popped" aria-expanded="false" aria-controls="bubble-popped"><span class="tile-title">"The midterms popped the AI bubble."</span><span class="tile-teaser">Two days is not a trend.</span><span class="tile-foot"><span class="tile-chips"></span><span class="tile-open" aria-hidden="true"></span></span></button>
+<section class="card" id="bubble-popped" hidden aria-labelledby="h-bubble-popped"><h3 class="card-title" id="h-bubble-popped">The other side</h3>
+<div class="qa">
+    <div class="q">"The midterms popped the AI bubble."</div>
+    <div class="ans like"><div class="ans-label">The counter</div><div class="ans-text">The S&amp;P 500 ended 5 November 6% below its record. The average year since 2000 has a 16% drop in it somewhere. Two days is not a trend.</div></div>
+  </div>
+</section>
+    </div>
+  </section>
+  </section>
+
+  <div class="col">
+    <h2 class="section">The one date to watch</h2>
+    <p>Republicans still run Congress until 3 January. The annual defense bill isn't finished, and the final text should appear around 7 December. If the AI industry manages to get its state-override language into that bill — most likely by attaching it to a kids'-safety package — then three of the issues above partly reverse: the federal override, data centers, and kids and chatbots. The odds are poor: Democrats can still block it in the Senate, where most bills need 60 votes, and they have no reason to give away in December what they'll own in January. But it's the one thing that could change this picture before the new Congress sits down.</p>
+    <h2 class="section">Where this leaves you</h2>
+    <div class="pullquote">
+    <p>The election changed who can say no. It didn't change who can say yes.</p>
+  </div>
+    <p>Local voters, states, utility regulators and congressional committees all picked up the power to stop pieces of the AI buildout. Nobody picked up the power to write a national rule — and the president kept every tool he had. On national AI policy he is still the only person who can act alone. That's the world for the next two years. Plan for it.</p>
+  </div>
+  <figure class="fig col-wide"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" role="img">
+<rect width="860" height="560" fill="#ece4d4"/>
+<text x="32" y="40" font-size="10" fill="#8B7355" text-anchor="start" font-weight="bold" letter-spacing="0.18em" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif">FIGURE 1</text>
+<text x="32" y="72" font-size="22" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="-0.01em">The election changed who can say no, not who can say yes</text>
+<text x="32" y="96" font-size="13" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Five places AI policy gets decided, and what 3 November did to each.</text>
+<line x1="32" y1="112" x2="828" y2="112" stroke="#1c1813" stroke-width="1.5"/>
+<text x="32" y="134" font-size="10" fill="#8B7355" text-anchor="start" font-weight="bold" letter-spacing="0.18em" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif">WHO</text>
+<text x="250" y="134" font-size="10" fill="#8B7355" text-anchor="start" font-weight="bold" letter-spacing="0.18em" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif">BEFORE 3 NOV</text>
+<text x="500" y="134" font-size="10" fill="#8B7355" text-anchor="start" font-weight="bold" letter-spacing="0.18em" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif">AFTER</text>
+<text x="722" y="134" font-size="10" fill="#8B7355" text-anchor="start" font-weight="bold" letter-spacing="0.18em" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif">VERDICT</text>
+<line x1="32" y1="144" x2="828" y2="144" stroke="#cfc5b0" stroke-width="1"/>
+<text x="32" y="184" font-size="14" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">Local voters</text>
+<text x="250" y="184" font-size="12" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Scattered zoning fights</text>
+<text x="500" y="184" font-size="12" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">40 of 41 data-center ballot measures</text>
+<text x="500" y="200" font-size="12" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">went their way; a copy-and-paste</text>
+<text x="500" y="216" font-size="12" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">template</text>
+<rect x="722" y="172" width="106" height="18" fill="#2A4E8C"/><text x="775" y="184.5" font-size="10" font-weight="bold" fill="#E0EAFA" text-anchor="middle" letter-spacing="0.12em">STRONGER</text>
+<line x1="32" y1="226" x2="828" y2="226" stroke="#cfc5b0" stroke-width="1"/>
+<text x="32" y="250" font-size="14" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">Governors and</text>
+<text x="32" y="267" font-size="14" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">state legislatures</text>
+<text x="250" y="250" font-size="12" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Under threat of a federal override</text>
+<text x="500" y="250" font-size="12" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Override dead until 2029; TX, OH, GA</text>
+<text x="500" y="266" font-size="12" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">governors ran on limits; two more</text>
+<text x="500" y="282" font-size="12" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">states under one-party control</text>
+<rect x="722" y="238" width="106" height="18" fill="#2A4E8C"/><text x="775" y="250.5" font-size="10" font-weight="bold" fill="#E0EAFA" text-anchor="middle" letter-spacing="0.12em">STRONGER</text>
+<line x1="32" y1="292" x2="828" y2="292" stroke="#cfc5b0" stroke-width="1"/>
+<text x="32" y="316" font-size="14" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">Utility</text>
+<text x="32" y="333" font-size="14" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">commissions</text>
+<text x="250" y="316" font-size="12" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Mostly approved data-center deals</text>
+<text x="500" y="316" font-size="12" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Georgia's flipped after six rate</text>
+<text x="500" y="332" font-size="12" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">rises; every other commission</text>
+<text x="500" y="348" font-size="12" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">watched</text>
+<rect x="722" y="304" width="106" height="18" fill="#2A4E8C"/><text x="775" y="316.5" font-size="10" font-weight="bold" fill="#E0EAFA" text-anchor="middle" letter-spacing="0.12em">STRONGER</text>
+<line x1="32" y1="358" x2="828" y2="358" stroke="#cfc5b0" stroke-width="1"/>
+<text x="32" y="382" font-size="14" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">Congress</text>
+<text x="250" y="382" font-size="12" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Light-touch GOP committees</text>
+<text x="500" y="382" font-size="12" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Democratic chairs, subpoenas,</text>
+<text x="500" y="398" font-size="12" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">budget conditions. Still cannot pass a</text>
+<text x="500" y="414" font-size="12" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">law past a veto</text>
+<rect x="722" y="370" width="106" height="18" fill="#2A4E8C"/><text x="775" y="382.5" font-size="10" font-weight="bold" fill="#E0EAFA" text-anchor="middle" letter-spacing="0.12em">CAN BLOCK</text>
+<line x1="32" y1="424" x2="828" y2="424" stroke="#cfc5b0" stroke-width="1"/>
+<text x="32" y="448" font-size="14" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Fraunces', 'Fraunces', Georgia, serif" letter-spacing="0em">The White House</text>
+<text x="250" y="448" font-size="12" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">Executive order, DOJ lawsuits</text>
+<text x="250" y="464" font-size="12" fill="#4A4840" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">against states, procurement rules</text>
+<text x="500" y="448" font-size="12" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">All of it still stands. Lawsuits are</text>
+<text x="500" y="464" font-size="12" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">now the only federal tool, so expect</text>
+<text x="500" y="480" font-size="12" fill="#1c1813" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0em">more</text>
+<rect x="722" y="436" width="106" height="18" fill="none" stroke="#8B7355" stroke-width="1"/><text x="775" y="449.5" font-size="10" font-weight="bold" fill="#8B7355" text-anchor="middle" letter-spacing="0.12em">UNCHANGED</text>
+<line x1="32" y1="490" x2="828" y2="490" stroke="#cfc5b0" stroke-width="1"/>
+<text x="32" y="542" font-size="11" fill="#8a7d68" text-anchor="start" font-weight="normal" font-family="'Hanken Grotesk', 'Hanken Grotesk', Arial, sans-serif" letter-spacing="0.03em">Sources: Ballotpedia via CNBC; Foley; Ropes &amp; Gray; S&amp;P Global; Legal500. Status as of 9 Nov 2026.</text>
+</svg></figure>
+  <div class="col">
+  <a class="xlink xlink-end" href="voters-didnt-reject-ai.html"><span><b>Want the whole argument in order?</b> Read the full article.</span><span class="go">Open &rarr;</span></a>
+<div class="sources">
+    <h2>Sources</h2>
+    <ol>
+      <li>Election results: CBS News, CNN, Associated Press (via Yahoo), 4–9 Nov 2026. Final Senate count 56–44 (Yahoo News, US News, 17–18 Nov). House: Democrats 259, Republicans 173, with three seats not yet called (Associated Press count, 1 Dec).</li>
+      <li>Exit poll: NBC News / SSRS, 3 Nov 2026, as reported by The Decoder and The Conversation.</li>
+      <li>Ballot measures: Ballotpedia, as analysed by CNBC and Reuters; State Capital Lobbyist tracker.</li>
+      <li>Preemption and federal policy: Executive Order 14365 (11 Dec 2025); Ropes &amp; Gray; Foley &amp; Lardner, "Blue Wave, New AI Rules?"; R Street Institute; Legal500; Fisher Phillips.</li>
+      <li>Governors and capacity: Fortune; CNBC (Wells Fargo estimates); Texas Tribune via KSAT; King &amp; Spalding; Quartz.</li>
+      <li>Georgia Public Service Commission: S&amp;P Global; Inside Climate News; Atlanta News First.</li>
+      <li>Colorado attorney general: Colorado Politics; Axios Denver. Colorado's AI law and the xAI challenge: Davis Wright Tremaine; McDermott Will &amp; Schulte; Chambers.</li>
+      <li>Utility regulators since May: Edison Electric Institute via Environment+Energy Leader (23 states); WUSF (Florida); WUNC (North Carolina). Pennsylvania: Spotlight PA.</li>
+      <li>Electricity prices: FactCheck.org on PJM capacity prices; EIA via Reuters; Federal Reserve Bank of Dallas working paper (2026).</li>
+      <li>Super PACs: The Next Web; Fast Company; WIRED via Daily Caller. Spending totals differ across trackers.</li>
+      <li>Markets: CNBC; Charles Schwab; Council on Foreign Relations.</li>
+      <li>Stephen Miller appointment: NPR, 9 Nov 2026.</li>
+    </ol>
+    <div class="note">Published 2 December 2026. The House count is the Associated Press's as of 1 December. Market figures are for 5 and 6 November. Disclosure: this piece was researched with Claude, made by Anthropic, which donated to one of the AI political funds discussed.</div>
+  </div>
+  </div>
+<div class="col"><div data-mp-subscribe-here></div></div>
+</main>
+
+</div>
+
+<script>
+(function () {
+  var tiles = [].slice.call(document.querySelectorAll('.tile[aria-controls]'));
+  var allTiles = [].slice.call(document.querySelectorAll('.tile'));
+  var ids = tiles.map(function (t) { return t.getAttribute('aria-controls'); });
+  var read = {}, current = null, showAll = false;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var progress = document.getElementById('progress');
+  var toggleAll = document.getElementById('toggle-all');
+
+  function card(id) { return document.getElementById(id); }
+  function tileFor(id) { return document.getElementById('t-' + id); }
+  function label(id) {
+    var t = tileFor(id), n = t.querySelector('.tile-num');
+    return (n ? n.textContent + ' ' : '') + t.querySelector('.tile-title').textContent;
+  }
+  function upd() {
+    if (progress) progress.textContent = 'Opened ' + Object.keys(read).length + ' of ' + ids.length;
+  }
+  function setHash(id) {
+    try { history.replaceState(null, '', id ? '#' + id : location.pathname + location.search); }
+    catch (e) { if (id) { try { location.hash = id; } catch (e2) {} } }
+  }
+  function hide(id) {
+    card(id).hidden = true;
+    tileFor(id).setAttribute('aria-expanded', 'false');
+  }
+  function open(id, move) {
+    var c = card(id), t = tileFor(id);
+    if (!c || !t) return;
+    read[id] = true; t.classList.add('is-read'); upd();
+    if (!showAll) {
+      if (current && current !== id) hide(current);
+      c.hidden = false; t.setAttribute('aria-expanded', 'true'); current = id; setHash(id);
+    }
+    if (move) {
+      requestAnimationFrame(function () {
+        try { c.focus({ preventScroll: true }); } catch (e) {}
+        c.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' });
+      });
+    }
+  }
+  function close(refocus) {
+    if (!current) return;
+    var t = tileFor(current); hide(current); current = null; setHash('');
+    if (refocus) { try { t.focus({ preventScroll: true }); } catch (e) {} t.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' }); }
+  }
+
+  ids.forEach(function (id, i) {
+    var c = card(id);
+    c.setAttribute('tabindex', '-1');
+    var x = document.createElement('button');
+    x.type = 'button'; x.className = 'card-close'; x.textContent = 'Close';
+    x.setAttribute('aria-label', 'Close ' + label(id));
+    x.addEventListener('click', function () { close(true); });
+    c.insertBefore(x, c.firstChild);
+    var nav = document.createElement('div'); nav.className = 'card-nav';
+    [i - 1, i + 1].forEach(function (j, k) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'btn';
+      if (j < 0 || j >= ids.length) { b.disabled = true; b.textContent = k ? 'That was the last one' : 'This is the first one'; }
+      else { b.textContent = (k ? 'Next: ' : 'Back: ') + label(ids[j]); b.addEventListener('click', function () { open(ids[j], true); }); }
+      nav.appendChild(b);
+    });
+    c.appendChild(nav);
+    tileFor(id).addEventListener('click', function () {
+      if (this.getAttribute('aria-expanded') === 'true') close(false); else open(id, true);
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('[data-open]') : null;
+    if (b) { e.preventDefault(); open(b.getAttribute('data-open'), true); }
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && current && !showAll) close(true); });
+
+  if (toggleAll) toggleAll.addEventListener('click', function () {
+    showAll = !showAll;
+    document.body.classList.toggle('show-all', showAll);
+    ids.forEach(function (id) { card(id).hidden = showAll ? false : id !== current; });
+    toggleAll.textContent = showAll ? 'Back to the board' : 'Show everything';
+    toggleAll.setAttribute('aria-pressed', showAll ? 'true' : 'false');
+  });
+
+  var filters = [].slice.call(document.querySelectorAll('[data-filter]'));
+  filters.forEach(function (f) {
+    f.addEventListener('click', function () {
+      var v = f.getAttribute('data-filter');
+      filters.forEach(function (g) { g.setAttribute('aria-pressed', g === f ? 'true' : 'false'); });
+      allTiles.forEach(function (t) {
+        var tv = t.getAttribute('data-verdict');
+        t.classList.toggle('is-dim', v !== 'all' && !!tv && (' ' + tv + ' ').indexOf(' ' + v + ' ') < 0);
+      });
+    });
+  });
+
+  [].slice.call(document.querySelectorAll('.ripple [data-ring]')).forEach(function (el) {
+    function hot(on) {
+      [].slice.call(document.querySelectorAll('.ripple [data-ring="' + el.getAttribute('data-ring') + '"]')).forEach(function (x) {
+        if (x.classList.contains('ring') || x.classList.contains('ring-row')) x.classList.toggle('is-hot', on);
+      });
+    }
+    el.addEventListener('mouseenter', function () { hot(true); });
+    el.addEventListener('mouseleave', function () { hot(false); });
+    el.addEventListener('focus', function () { hot(true); });
+    el.addEventListener('blur', function () { hot(false); });
+  });
+
+  function fromHash() {
+    var id = (location.hash || '').replace('#', '');
+    if (id && ids.indexOf(id) >= 0 && id !== current) open(id, true);
+  }
+  window.addEventListener('hashchange', fromHash);
+  upd(); fromHash();
+})();
+</script>
+
+  <footer style="background:#1c1813; color:#c4b9a4;">
+    <div style="max-width:1180px; margin:0 auto; padding:56px 32px; display:flex; justify-content:space-between; gap:32px; flex-wrap:wrap;">
+      <div>
+        <div style="display:flex; flex-direction:column; line-height:0.96; margin-bottom:14px;">
+          <span style="font-family:'Fraunces', Georgia, serif; font-weight:700; font-size:18px; color:#f4ecdc;">MEAT <span style="color:#b0463a;">&amp;</span> POTATOES</span>
+          <span style="font-weight:600; font-size:8.5px; letter-spacing:0.34em; text-transform:uppercase; color:#b0463a; margin-top:4px;">Plain-spoken AI</span>
+        </div>
+        <p style="font-size:14px; line-height:1.5; max-width:300px; margin:0;">The essential stuff about AI. A free blog by an AI consulting practice.</p>
+      </div>
+      <div style="display:flex; gap:64px; flex-wrap:wrap;">
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <span style="font-family:'Hanken Grotesk', sans-serif; font-size:12px; letter-spacing:0.12em; color:#8a7d68;">COURSES</span>
+          <a class="footlink" href="what.html" style="font-size:15px; color:#c4b9a4;">What is AI</a>
+          <a class="footlink" href="why.html" style="font-size:15px; color:#c4b9a4;">Why it matters</a>
+          <a class="footlink" href="how.html" style="font-size:15px; color:#c4b9a4;">How to use it</a>
+          <a class="footlink" href="cookbook.html" style="font-size:15px; color:#c4b9a4;">The cookbook</a>
+          <a class="footlink" href="faq.html" style="font-size:15px; color:#c4b9a4;">AI questions</a>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <span style="font-family:'Hanken Grotesk', sans-serif; font-size:12px; letter-spacing:0.12em; color:#8a7d68;">PRACTICE</span>
+          <a class="footlink" href="index.html#consult" style="font-size:15px; color:#c4b9a4;">Consulting</a>
+          <a class="footlink" href="who.html" style="font-size:15px; color:#c4b9a4;">Who does what</a>
+          <a class="footlink" href="where.html" style="font-size:15px; color:#c4b9a4;">Where the rules are</a>
+        </div>
+      </div>
+    </div>
+    <div style="border-top:1px solid rgba(236,228,212,0.1);">
+      <div style="max-width:1180px; margin:0 auto; padding:22px 32px; font-family:'Hanken Grotesk', sans-serif; font-size:12px; color:#8a7d68;">© 2026 Meatandpotatoes.ai — all signal, no filler.</div>
+    </div>
+  </footer>
+
+</div>
+
+</body></html>
