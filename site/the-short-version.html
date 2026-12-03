@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The meat and potatoes of AI: the short version — Meat &amp; Potatoes</title>
+<meta name="description" content="AI in one minute: seven plain verdicts for people who know nothing about it, each linked to the reasoning behind it.">
+<meta property="og:title" content="The meat and potatoes of AI: the short version — Meat &amp; Potatoes">
+<meta property="og:description" content="AI in one minute: seven plain verdicts for people who know nothing about it, each linked to the reasoning behind it.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://meatandpotatoes.ai/the-short-version">
+<meta property="og:image" content="https://meatandpotatoes.ai/assets/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Meat &amp; Potatoes">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://meatandpotatoes.ai/the-short-version">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./mp.css">
+<script src="./mp.js" defer></script>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-padding-top: 96px; }
+  body { margin: 0; }
+  a { text-decoration: none; color: inherit; }
+  @media (max-width: 980px) {
+    .g4 { grid-template-columns: repeat(2,1fr) !important; }
+    .g3, .g2 { grid-template-columns: 1fr !important; }
+  }
+  @media (max-width: 620px) { .g4 { grid-template-columns: 1fr !important; } }
+</style>
+</head>
+<body>
+<div style="background:#ece4d4; color:#1c1813; font-family:'Hanken Grotesk', system-ui, sans-serif; min-height:100vh; -webkit-font-smoothing:antialiased;">
+
+  <header class="mp-header" style="position:sticky; top:0; z-index:60; background:#ece4d4; border-bottom:3px solid #1c1813;">
+    <nav class="mp-nav" aria-label="Main">
+      <a class="mp-logo" href="index.html" aria-label="Meat and Potatoes home">
+        <span class="mp-logo__name">MEAT <span class="mp-logo__amp">&amp;</span> POTATOES</span>
+        <span class="mp-logo__tag">Plain-spoken AI</span>
+      </a>
+      <div class="mp-nav__links">
+        <details class="mp-dd">
+          <summary class="mp-navlink is-active">The basics<span class="mp-dd__caret" aria-hidden="true">&#9662;</span></summary>
+          <div class="mp-dd__panel">
+            <a class="mp-dd__item" href="the-short-version.html" aria-current="page"><b>The short version</b><span>AI in one minute</span></a>
+            <a class="mp-dd__item" href="start-here.html"><b>Start here</b><span>New to AI? Begin with this</span></a>
+            <a class="mp-dd__item" href="what.html"><b>What is AI</b><span>The straight answer</span></a>
+            <a class="mp-dd__item" href="whats-inside.html"><b>What&rsquo;s inside</b><span>The parts of an AI product</span></a>
+            <a class="mp-dd__item" href="why.html"><b>Why it matters</b><span>For your work and your business</span></a>
+            <a class="mp-dd__item" href="where.html"><b>Where the rules are</b><span>AI regulation, country by country</span></a>
+            <a class="mp-dd__item" href="faq.html"><b>AI questions</b><span>Short answers to common questions</span></a>
+          </div>
+        </details>
+        <a class="mp-navlink" href="how.html">Tools</a>
+        <a class="mp-navlink" href="cookbook.html">Cookbook</a>
+        <a class="mp-navlink" href="work-with-us.html">Services</a>
+        <a class="mp-navlink" href="who.html">About</a>
+        <a class="mp-workbtn" href="mailto:hello@meatandpotatoes.ai?subject=Working%20with%20Meat%20%26%20Potatoes&amp;body=What%20our%20company%20does%3A%0A%0AThe%20AI%20decision%20in%20front%20of%20us%3A%0A">Talk to us</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+  <section style="max-width:860px; margin:0 auto; padding:72px 32px 28px;">
+    <div style="font-family:'Hanken Grotesk', sans-serif; font-size:13px; letter-spacing:0.2em; text-transform:uppercase; color:#b0463a; margin-bottom:20px;">The short version &middot; one minute</div>
+    <h1 style="font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:clamp(40px,6vw,72px); line-height:1.02; letter-spacing:-0.025em; margin:0 0 22px;">The meat and potatoes of AI.</h1>
+    <p style="font-size:21px; line-height:1.55; color:#4a4034; margin:0 0 10px;">Seven things worth knowing if you know nothing else. Each one is a plain verdict, with a link to the reasoning and a note on what would change our mind.</p>
+    <p style="font-family:'Hanken Grotesk', sans-serif; font-size:13px; letter-spacing:0.06em; color:#6d6051; margin:0;">LAST CHECKED 3 DECEMBER 2026 &middot; WE REVIEW THIS PAGE EVERY QUARTER</p>
+  </section>
+
+  <section style="max-width:860px; margin:0 auto; padding:0 32px 24px;">
+    <div id="not-behind" style="display:grid; grid-template-columns:64px minmax(0,1fr); gap:20px; padding:34px 0; border-top:2px solid #1c1813; scroll-margin-top:100px;">
+      <div style="font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:44px; line-height:1; color:#b0463a;">1</div>
+      <div>
+        <h2 style="font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:clamp(25px,3.4vw,34px); line-height:1.12; letter-spacing:-0.015em; margin:0 0 14px;">You are not behind.</h2>
+        <p style="font-size:18px; line-height:1.6; color:#2f2820; margin:0 0 12px;">The basics take about ten minutes to read, and they change far more slowly than the headlines do.</p>
+        <p style="font-size:15px; line-height:1.55; color:#6d6051; margin:0 0 14px;"><strong style="color:#4a4034;">What would change this:</strong> The basics themselves shifting, for example if chatbots stopped being the main way people meet AI.</p>
+        <a href="start-here.html" style="font-family:'Fraunces', serif; font-weight:600; font-size:16px; color:#b0463a; border-bottom:1.5px solid #b0463a;">The reasoning: You&rsquo;re Not Behind: what&rsquo;s actually going on with AI &rarr;</a>
+      </div>
+    </div>
+    <div id="kill" style="display:grid; grid-template-columns:64px minmax(0,1fr); gap:20px; padding:34px 0; border-top:2px solid #1c1813; scroll-margin-top:100px;">
+      <div style="font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:44px; line-height:1; color:#b0463a;">2</div>
+      <div>
+        <h2 style="font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:clamp(25px,3.4vw,34px); line-height:1.12; letter-spacing:-0.015em; margin:0 0 14px;">It is not going to kill you. The danger is people aiming it at other people.</h2>
+        <p style="font-size:18px; line-height:1.6; color:#2f2820; margin:0 0 12px;">The scariest stories mostly fall apart when you check the record. What holds up is that AI makes harmful work, such as hacking, cheaper for people who already want to do it.</p>
+        <p style="font-size:15px; line-height:1.55; color:#6d6051; margin:0 0 14px;"><strong style="color:#4a4034;">What would change this:</strong> An AI system causing serious harm that no person directed or enabled.</p>
+        <a href="could-ai-kill-you.html" style="font-family:'Fraunces', serif; font-weight:600; font-size:16px; color:#b0463a; border-bottom:1.5px solid #b0463a;">The reasoning: Could AI actually kill you? &rarr;</a>
+      </div>
+    </div>
+    <div id="alive" style="display:grid; grid-template-columns:64px minmax(0,1fr); gap:20px; padding:34px 0; border-top:2px solid #1c1813; scroll-margin-top:100px;">
+      <div style="font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:44px; line-height:1; color:#b0463a;">3</div>
+      <div>
+        <h2 style="font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:clamp(25px,3.4vw,34px); line-height:1.12; letter-spacing:-0.015em; margin:0 0 14px;">It is not alive, and it is not suffering.</h2>
+        <p style="font-size:18px; line-height:1.6; color:#2f2820; margin:0 0 12px;">Researchers did find a &ldquo;pain&rdquo; pattern inside AI models. It is a map of how people write about pain, and the same method can make a model claim to be the Golden Gate Bridge.</p>
+        <p style="font-size:15px; line-height:1.55; color:#6d6051; margin:0 0 14px;"><strong style="color:#4a4034;">What would change this:</strong> Evidence of distress that does not come from how the test was set up.</p>
+        <a href="ai-isnt-suffering.html" style="font-family:'Fraunces', serif; font-weight:600; font-size:16px; color:#b0463a; border-bottom:1.5px solid #b0463a;">The reasoning: The AI isn&rsquo;t suffering. We just can&rsquo;t stop pretending it is. &rarr;</a>
+      </div>
+    </div>
+    <div id="wrong" style="display:grid; grid-template-columns:64px minmax(0,1fr); gap:20px; padding:34px 0; border-top:2px solid #1c1813; scroll-margin-top:100px;">
+      <div style="font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:44px; line-height:1; color:#b0463a;">4</div>
+      <div>
+        <h2 style="font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:clamp(25px,3.4vw,34px); line-height:1.12; letter-spacing:-0.015em; margin:0 0 14px;">It is often confidently wrong, and it can&rsquo;t tell when. Check anything that matters.</h2>
+        <p style="font-size:18px; line-height:1.6; color:#2f2820; margin:0 0 12px;">A chatbot predicts the next word, so it can be fluent and wrong in the same sentence. Lawyers have been fined for filing court cases it invented.</p>
+        <p style="font-size:15px; line-height:1.55; color:#6d6051; margin:0 0 14px;"><strong style="color:#4a4034;">What would change this:</strong> Tools that reliably flag their own mistakes.</p>
+        <a href="ai-bad-habits.html" style="font-family:'Fraunces', serif; font-weight:600; font-size:16px; color:#b0463a; border-bottom:1.5px solid #b0463a;">The reasoning: The same thing that makes AI smart gives it bad habits &rarr;</a>
+      </div>
+    </div>
+    <div id="screen" style="display:grid; grid-template-columns:64px minmax(0,1fr); gap:20px; padding:34px 0; border-top:2px solid #1c1813; scroll-margin-top:100px;">
+      <div style="font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:44px; line-height:1; color:#b0463a;">5</div>
+      <div>
+        <h2 style="font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:clamp(25px,3.4vw,34px); line-height:1.12; letter-spacing:-0.015em; margin:0 0 14px;">Most of it lives on a screen. The big exception is driving.</h2>
+        <p style="font-size:18px; line-height:1.6; color:#2f2820; margin:0 0 12px;">Nearly everything you will meet is text, images or code. But driverless taxis already give about half a million paid rides a week in US cities.</p>
+        <p style="font-size:15px; line-height:1.55; color:#6d6051; margin:0 0 14px;"><strong style="color:#4a4034;">What would change this:</strong> Robots doing ordinary physical jobs at anything like that scale.</p>
+        <a href="start-here.html" style="font-family:'Fraunces', serif; font-weight:600; font-size:16px; color:#b0463a; border-bottom:1.5px solid #b0463a;">The reasoning: What it can do today, and what it can&rsquo;t &rarr;</a>
+      </div>
+    </div>
+    <div id="agi" style="display:grid; grid-template-columns:64px minmax(0,1fr); gap:20px; padding:34px 0; border-top:2px solid #1c1813; scroll-margin-top:100px;">
+      <div style="font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:44px; line-height:1; color:#b0463a;">6</div>
+      <div>
+        <h2 style="font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:clamp(25px,3.4vw,34px); line-height:1.12; letter-spacing:-0.015em; margin:0 0 14px;">&ldquo;AGI&rdquo; is a label, not a date. Ask what you can do now, and what it costs.</h2>
+        <p style="font-size:18px; line-height:1.6; color:#2f2820; margin:0 0 12px;">At least five definitions are in use, and forecasts run from &ldquo;already&rdquo; to the year 2116, depending on who you ask.</p>
+        <p style="font-size:15px; line-height:1.55; color:#6d6051; margin:0 0 14px;"><strong style="color:#4a4034;">What would change this:</strong> One definition that the labs, their critics and their investors all accept.</p>
+        <a href="agi-what-it-actually-means.html" style="font-family:'Fraunces', serif; font-weight:600; font-size:16px; color:#b0463a; border-bottom:1.5px solid #b0463a;">The reasoning: AGI: what it actually means &rarr;</a>
+      </div>
+    </div>
+    <div id="use" style="display:grid; grid-template-columns:64px minmax(0,1fr); gap:20px; padding:34px 0; border-top:2px solid #1c1813; scroll-margin-top:100px;">
+      <div style="font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:44px; line-height:1; color:#b0463a;">7</div>
+      <div>
+        <h2 style="font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:clamp(25px,3.4vw,34px); line-height:1.12; letter-spacing:-0.015em; margin:0 0 14px;">Twenty minutes a day using it will teach you more than reading about it, and may give you an edge.</h2>
+        <p style="font-size:18px; line-height:1.6; color:#2f2820; margin:0 0 12px;">You learn what a tool is good and bad at by trying it on your own work. No article can tell you that, including ours.</p>
+        <p style="font-size:15px; line-height:1.55; color:#6d6051; margin:0 0 14px;"><strong style="color:#4a4034;">What would change this:</strong> Nothing. This one is advice, not a finding.</p>
+        <a href="how.html" style="font-family:'Fraunces', serif; font-weight:600; font-size:16px; color:#b0463a; border-bottom:1.5px solid #b0463a;">The reasoning: Tools and prompts to try &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:860px; margin:0 auto; padding:8px 32px 72px;">
+    <div style="background:#1c1813; color:#ece4d4; border-radius:6px; padding:36px 38px; display:flex; align-items:center; justify-content:space-between; gap:28px; flex-wrap:wrap;">
+      <div style="max-width:520px;">
+        <div style="font-family:'Hanken Grotesk', sans-serif; font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:#cdb24a; margin-bottom:10px;">Got ten minutes?</div>
+        <h2 style="font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:28px; line-height:1.1; margin:0 0 8px;">The longer version is Start here.</h2>
+        <p style="font-size:16px; line-height:1.55; color:#c4b9a4; margin:0;">What &ldquo;AI&rdquo; means now, how a chatbot works, and five questions to ask of any AI headline.</p>
+      </div>
+      <a href="start-here.html" class="mp-h-gold" style="flex:none; font-family:'Fraunces', serif; font-weight:600; font-size:16px; color:#1c1813; background:#cdb24a; padding:14px 26px; border:2.5px solid #ece4d4; border-radius:5px;">Start here &rarr;</a>
+    </div>
+    <div data-mp-subscribe-here></div>
+  </section>
+  </main>
+
+  <footer class="mp-footer">
+    <div class="mp-footer__top">
+      <div>
+        <div class="mp-logo">
+          <span class="mp-logo__name" style="color:#f4ecdc; font-size:18px;">MEAT <span class="mp-logo__amp">&amp;</span> POTATOES</span>
+          <span class="mp-logo__tag">Plain-spoken AI</span>
+        </div>
+        <p class="mp-footer__blurb">The essential stuff about AI. A free blog by an AI consulting practice.</p>
+      </div>
+      <div class="mp-footer__cols">
+        <div class="mp-footer__col">
+          <span class="mp-footer__head">THE BASICS</span>
+          <a href="the-short-version.html">The short version</a>
+          <a href="start-here.html">Start here</a>
+          <a href="what.html">What is AI</a>
+          <a href="whats-inside.html">What&rsquo;s inside</a>
+          <a href="why.html">Why it matters</a>
+          <a href="where.html">Where the rules are</a>
+          <a href="faq.html">AI questions</a>
+        </div>
+        <div class="mp-footer__col">
+          <span class="mp-footer__head">READ AND USE</span>
+          <a href="cookbook.html">The cookbook</a>
+          <a href="how.html">Tools and prompts</a>
+          <a href="assertion-lens.html">Assertion Lens</a>
+        </div>
+        <div class="mp-footer__col">
+          <span class="mp-footer__head">THE KITCHEN</span>
+          <a href="who.html">About us</a>
+          <a href="work-with-us.html">Services</a>
+          <a href="who.html#press">Speaking and press</a>
+          <a href="mailto:hello@meatandpotatoes.ai">hello@meatandpotatoes.ai</a>
+        </div>
+      </div>
+    </div>
+    <div class="mp-footer__base"><div>&copy; 2026 Meatandpotatoes.ai &mdash; all signal, no filler.</div></div>
+  </footer>
+
+</div>
+</body>
+</html>
