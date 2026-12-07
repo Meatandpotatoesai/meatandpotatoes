@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI terms in plain English — Meat &amp; Potatoes</title>
+<meta name="description" content="Ten AI terms explained in plain English, one page each: language models, agents, RAG, hallucination, multimodal AI and more.">
+<meta property="og:title" content="AI terms in plain English — Meat &amp; Potatoes">
+<meta property="og:description" content="Ten AI terms explained in plain English, one page each: language models, agents, RAG, hallucination, multimodal AI and more.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://meatandpotatoes.ai/ai-terms">
+<meta property="og:image" content="https://meatandpotatoes.ai/assets/og/ai-terms.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Meat &amp; Potatoes">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Meat &amp; Potatoes" href="https://meatandpotatoes.ai/feed.xml">
+<link rel="canonical" href="https://meatandpotatoes.ai/ai-terms">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./mp.css">
+<script src="./mp.js" defer></script>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-padding-top: 96px; }
+  body { margin: 0; }
+  a { text-decoration: none; color: inherit; }
+  @media (max-width: 980px) {
+    .g4 { grid-template-columns: repeat(2,1fr) !important; }
+    .g3, .g2 { grid-template-columns: 1fr !important; }
+  }
+  @media (max-width: 620px) { .g4 { grid-template-columns: 1fr !important; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTermSet",
+  "name": "AI terms in plain English",
+  "url": "https://meatandpotatoes.ai/ai-terms",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://meatandpotatoes.ai/#organization",
+    "name": "Meat & Potatoes",
+    "url": "https://meatandpotatoes.ai/",
+    "logo": "https://meatandpotatoes.ai/assets/og-default.jpg"
+  },
+  "hasDefinedTerm": [
+    {
+      "@type": "DefinedTerm",
+      "name": "Large language model (LLM)",
+      "description": "A large language model is a program trained to predict what text comes next. It is the part of a chatbot that writes.",
+      "url": "https://meatandpotatoes.ai/what-is-a-large-language-model"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "AI agent",
+      "description": "An AI agent is an AI system that takes actions to reach a goal, where a chatbot only writes a reply.",
+      "url": "https://meatandpotatoes.ai/what-is-an-ai-agent"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Retrieval (RAG)",
+      "description": "RAG is a way of making an AI look things up before it answers, so the answer is based on real documents and not on memory alone.",
+      "url": "https://meatandpotatoes.ai/what-is-rag"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Hallucination",
+      "description": "AI makes things up because writing something true and writing something that merely sounds true are the same operation to it. The industry word for this is hallucination.",
+      "url": "https://meatandpotatoes.ai/why-does-ai-make-things-up"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Multimodal model",
+      "description": "A multimodal model is one AI system that can take in, and often produce, more than one kind of content: text, images, audio and sometimes video.",
+      "url": "https://meatandpotatoes.ai/what-is-multimodal-ai"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Image generation",
+      "description": "An AI image generator turns a written description into a picture. It has learned what images look like from millions of pictures paired with captions.",
+      "url": "https://meatandpotatoes.ai/what-is-ai-image-generation"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Video generation",
+      "description": "AI video generation turns a written description, or a still image, into a short moving clip.",
+      "url": "https://meatandpotatoes.ai/what-is-ai-video-generation"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Speech-to-text",
+      "description": "Speech-to-text is AI that listens to spoken audio and writes down the words. It is the ears of a voice assistant.",
+      "url": "https://meatandpotatoes.ai/what-is-speech-to-text"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Text-to-speech",
+      "description": "Text-to-speech is AI that reads written text aloud in a natural-sounding voice. It is the voice of a voice assistant.",
+      "url": "https://meatandpotatoes.ai/what-is-text-to-speech"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Memory and personalisation",
+      "description": "By default, a chatbot does not remember you between conversations. “Memory” is an added feature that saves notes about you and feeds them back in later.",
+      "url": "https://meatandpotatoes.ai/what-is-ai-memory"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div style="background:#ece4d4; color:#1c1813; font-family:'Hanken Grotesk', system-ui, sans-serif; min-height:100vh; -webkit-font-smoothing:antialiased;">
+
+  <header class="mp-header" style="position:sticky; top:0; z-index:60; background:#ece4d4; border-bottom:3px solid #1c1813;">
+    <nav class="mp-nav" aria-label="Main">
+      <a class="mp-logo" href="index.html" aria-label="Meat and Potatoes home">
+        <span class="mp-logo__name">MEAT <span class="mp-logo__amp">&amp;</span> POTATOES</span>
+        <span class="mp-logo__tag">Plain-spoken AI</span>
+      </a>
+      <div class="mp-nav__links">
+        <details class="mp-dd">
+          <summary class="mp-navlink is-active">The basics<span class="mp-dd__caret" aria-hidden="true">&#9662;</span></summary>
+          <div class="mp-dd__panel">
+            <a class="mp-dd__item" href="the-short-version.html"><b>The short version</b><span>AI in one minute</span></a>
+            <a class="mp-dd__item" href="start-here.html"><b>Start here</b><span>New to AI? Begin with this</span></a>
+            <a class="mp-dd__item" href="what.html"><b>What is AI</b><span>The straight answer</span></a>
+            <a class="mp-dd__item" href="whats-inside.html"><b>What&rsquo;s inside</b><span>The parts of an AI product</span></a>
+            <a class="mp-dd__item" href="why.html"><b>Why it matters</b><span>For your work and your business</span></a>
+            <a class="mp-dd__item" href="where.html"><b>Where the rules are</b><span>AI regulation, country by country</span></a>
+            <a class="mp-dd__item" href="faq.html"><b>AI questions</b><span>Short answers to common questions</span></a>
+            <a class="mp-dd__item" href="ai-terms.html"><b>AI terms</b><span>Ten words explained, one page each</span></a>
+          </div>
+        </details>
+        <a class="mp-navlink" href="how.html">Tools</a>
+        <a class="mp-navlink" href="cookbook.html">Cookbook</a>
+        <a class="mp-navlink" href="work-with-us.html">Services</a>
+        <a class="mp-navlink" href="who.html">About</a>
+        <a class="mp-workbtn" href="mailto:hello@meatandpotatoes.ai?subject=Working%20with%20Meat%20%26%20Potatoes&amp;body=What%20our%20company%20does%3A%0A%0AThe%20AI%20decision%20in%20front%20of%20us%3A%0A">Talk to us</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+  <section style="max-width:1180px; margin:0 auto; padding:72px 32px 72px;">
+    <div style="font-family:'Hanken Grotesk', sans-serif; font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:#b0463a; margin-bottom:20px;">AI terms</div>
+    <h1 style="font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:clamp(40px,6vw,72px); line-height:1.02; letter-spacing:-0.025em; margin:0 0 22px; max-width:820px;">AI terms, one page each.</h1>
+    <p style="font-size:21px; line-height:1.55; color:#4a4034; margin:0 0 36px; max-width:700px;">Ten words you keep hearing. Each page says what the thing is in one sentence, how it works, where it goes wrong, and what people confuse it with.</p>
+    <div class="mp-terms"><a href="what-is-a-large-language-model.html" class="mp-term"><span class="mp-term__n">What is a large language model?</span><span class="mp-term__d">A large language model is a program trained to predict what text comes next. It is the part of a chatbot that writes.</span></a><a href="what-is-an-ai-agent.html" class="mp-term"><span class="mp-term__n">What is an AI agent?</span><span class="mp-term__d">An AI agent is an AI system that takes actions to reach a goal, where a chatbot only writes a reply.</span></a><a href="what-is-rag.html" class="mp-term"><span class="mp-term__n">What is RAG (retrieval-augmented generation)?</span><span class="mp-term__d">RAG is a way of making an AI look things up before it answers, so the answer is based on real documents and not on memory alone.</span></a><a href="why-does-ai-make-things-up.html" class="mp-term"><span class="mp-term__n">Why does AI make things up?</span><span class="mp-term__d">AI makes things up because writing something true and writing something that merely sounds true are the same operation to it. The industry word for this is hallucination.</span></a><a href="what-is-multimodal-ai.html" class="mp-term"><span class="mp-term__n">What is multimodal AI?</span><span class="mp-term__d">A multimodal model is one AI system that can take in, and often produce, more than one kind of content: text, images, audio and sometimes video.</span></a><a href="what-is-ai-image-generation.html" class="mp-term"><span class="mp-term__n">How do AI image generators work?</span><span class="mp-term__d">An AI image generator turns a written description into a picture. It has learned what images look like from millions of pictures paired with captions.</span></a><a href="what-is-ai-video-generation.html" class="mp-term"><span class="mp-term__n">How does AI video generation work?</span><span class="mp-term__d">AI video generation turns a written description, or a still image, into a short moving clip.</span></a><a href="what-is-speech-to-text.html" class="mp-term"><span class="mp-term__n">What is speech-to-text?</span><span class="mp-term__d">Speech-to-text is AI that listens to spoken audio and writes down the words. It is the ears of a voice assistant.</span></a><a href="what-is-text-to-speech.html" class="mp-term"><span class="mp-term__n">What is text-to-speech?</span><span class="mp-term__d">Text-to-speech is AI that reads written text aloud in a natural-sounding voice. It is the voice of a voice assistant.</span></a><a href="what-is-ai-memory.html" class="mp-term"><span class="mp-term__n">Does AI remember what you tell it?</span><span class="mp-term__d">By default, a chatbot does not remember you between conversations. “Memory” is an added feature that saves notes about you and feeds them back in later.</span></a></div>
+    <div data-mp-subscribe-here style="margin-top:48px; max-width:780px;"></div>
+  </section>
+  </main>
+
+  <footer class="mp-footer">
+    <div class="mp-footer__top">
+      <div>
+        <div class="mp-logo">
+          <span class="mp-logo__name" style="color:#f4ecdc; font-size:18px;">MEAT <span class="mp-logo__amp">&amp;</span> POTATOES</span>
+          <span class="mp-logo__tag">Plain-spoken AI</span>
+        </div>
+        <p class="mp-footer__blurb">The essential stuff about AI. A free blog by an AI consulting practice.</p>
+      </div>
+      <div class="mp-footer__cols">
+        <div class="mp-footer__col">
+          <span class="mp-footer__head">THE BASICS</span>
+          <a href="the-short-version.html">The short version</a>
+          <a href="start-here.html">Start here</a>
+          <a href="what.html">What is AI</a>
+          <a href="whats-inside.html">What&rsquo;s inside</a>
+          <a href="why.html">Why it matters</a>
+          <a href="where.html">Where the rules are</a>
+          <a href="faq.html">AI questions</a>
+          <a href="ai-terms.html">AI terms</a>
+        </div>
+        <div class="mp-footer__col">
+          <span class="mp-footer__head">READ AND USE</span>
+          <a href="cookbook.html">The cookbook</a>
+          <a href="how.html">Tools and prompts</a>
+          <a href="assertion-lens.html">Assertion Lens</a>
+          <a href="feed.xml">RSS feed</a>
+        </div>
+        <div class="mp-footer__col">
+          <span class="mp-footer__head">THE KITCHEN</span>
+          <a href="who.html">About us</a>
+          <a href="work-with-us.html">Services</a>
+          <a href="who.html#press">Speaking and press</a>
+          <a href="mailto:hello@meatandpotatoes.ai">hello@meatandpotatoes.ai</a>
+        </div>
+      </div>
+    </div>
+    <div class="mp-footer__base"><div>&copy; 2026 Meatandpotatoes.ai &mdash; all signal, no filler.</div></div>
+  </footer>
+
+</div>
+</body>
+</html>

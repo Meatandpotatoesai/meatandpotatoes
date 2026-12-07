@@ -219,3 +219,9 @@ only way back if a deploy goes wrong.
 - **Read next:** every article ends with a `<nav class="mp-next">` block of three related links (styled in `mp.css`). Add one by hand to a new article, inside `<article>` at the very end.
 - **Homepage photo:** served as WebP in three sizes (`assets/kitchen-hero-960/1280/1760.webp`), with the original JPEG as the fallback.
 - Every page now carries structured data (`application/ld+json`).
+
+## December 2026: share images, share buttons, AI terms
+
+- **Share images:** every page has its own 1200x630 card in `site/assets/og/<page>.jpg`, referenced by its `og:image` tag. `tools/build_share_images.py` shows how they were made (it needs Playwright, Chrome and the three fonts installed locally; paths at the top of the file need adjusting). The homepage and "Could AI actually kill you?" keep their own images.
+- **Share buttons:** `<div class="mp-share">` holds LinkedIn, X, email and copy-link. Articles carry one above "Read next"; each verdict on the short-version page carries a small one. The copy button uses `data-mp-copylink="https://..."` (handled in `mp.js`).
+- **AI terms:** ten pages (`what-is-*.html`, `why-does-ai-make-things-up.html`) plus the index `ai-terms.html`. They are linked from the header menu, the footer, `whats-inside.html` and `faq.html`, and listed in the sitemap.

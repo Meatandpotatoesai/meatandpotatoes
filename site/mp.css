@@ -234,3 +234,19 @@ html, body { overflow-x:clip; }
 .mp-next__cat { font-family:'Hanken Grotesk', sans-serif; font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:#8a7d68; }
 .mp-next__t { font-family:'Fraunces', Georgia, serif; font-weight:500; font-size:18px; line-height:1.25; }
 @media (max-width:760px) { .mp-next__g { grid-template-columns:1fr; } }
+
+/* Share row: LinkedIn, X, email, copy link */
+.mp-share { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:36px; padding-top:22px; border-top:1px solid rgba(28,20,15,0.16); font-family:'Hanken Grotesk', sans-serif; }
+.mp-share__l { font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:#8a7d68; margin-right:4px; }
+.mp-share a, .mp-share button { font-family:inherit; font-size:14px; font-weight:600; line-height:1; color:#1c1813; background:#f4ecdc; padding:10px 14px; border:1.5px solid #1c1813; border-radius:5px; cursor:pointer; text-decoration:none; }
+.mp-share a:hover, .mp-share button:hover { background:#b0463a; color:#f4ecdc; }
+.mp-share a:focus-visible, .mp-share button:focus-visible { outline:2px solid #b0463a; outline-offset:3px; }
+.mp-share--sm { margin-top:16px; padding-top:0; border-top:0; gap:8px; }
+.mp-share--sm a, .mp-share--sm button { font-size:12.5px; padding:7px 10px; background:transparent; border-color:rgba(28,20,15,0.35); }
+/* AI terms grid */
+.mp-terms { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.mp-term { display:flex; flex-direction:column; gap:8px; padding:22px; background:#f4ecdc; border:1.5px solid #1c1813; border-radius:6px; color:#1c1813; text-decoration:none; transition:transform .12s, box-shadow .12s; }
+.mp-term:hover { transform:translate(-2px,-2px); box-shadow:4px 4px 0 #b0463a; }
+.mp-term__n { font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:21px; line-height:1.2; }
+.mp-term__d { font-size:15.5px; line-height:1.55; color:#4a4034; }
+@media (max-width:760px) { .mp-terms { grid-template-columns:1fr; } }

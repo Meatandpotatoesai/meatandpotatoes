@@ -180,6 +180,17 @@
     for (var i = 0; i < open.length; i++) {
       if (!open[i].contains(e.target)) open[i].removeAttribute('open');
     }
+    /* Share row: <button data-mp-copylink="https://..."> copies that address. */
+    var lk = e.target.closest ? e.target.closest('[data-mp-copylink]') : null;
+    if (lk) {
+      var url = lk.getAttribute('data-mp-copylink'), old = lk.getAttribute('data-mp-label') || lk.textContent;
+      lk.setAttribute('data-mp-label', old);
+      var say = function (t) { lk.textContent = t; setTimeout(function () { lk.textContent = old; }, 2200); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { say('Copied'); }, function () { window.prompt('Copy this link', url); });
+      } else { window.prompt('Copy this link', url); }
+      return;
+    }
     var btn = e.target.closest ? e.target.closest('[data-mp-copy]') : null;
     if (!btn) return;
     var src = document.getElementById(btn.getAttribute('data-mp-copy'));
