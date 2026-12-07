@@ -210,3 +210,12 @@ only way back if a deploy goes wrong.
 - **The header's "Work with us" button is a `mailto:` link** to
   hello@meatandpotatoes.ai. The offers page is still `work-with-us.html`,
   linked as "Services" in the header and footer, and from the homepage and About.
+
+## December 2026: search and feed changes
+
+- **Page titles** (`<title>`) are now written for search and kept under about 60 characters. They can differ from the headline on the page. When you add an article, write the title as the question a reader would type.
+- **Descriptions** are kept between 70 and 165 characters.
+- **RSS feed:** `site/feed.xml` is built from the cards in `cookbook.html`. After adding an article card, run `python3 tools/build_feed.py` from the repo root.
+- **Read next:** every article ends with a `<nav class="mp-next">` block of three related links (styled in `mp.css`). Add one by hand to a new article, inside `<article>` at the very end.
+- **Homepage photo:** served as WebP in three sizes (`assets/kitchen-hero-960/1280/1760.webp`), with the original JPEG as the fallback.
+- Every page now carries structured data (`application/ld+json`).
